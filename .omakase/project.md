@@ -13,7 +13,7 @@ The goal, in the owner's words: "even mid-tier models can work better, stronger 
 
 - `bash tests/check-skill.sh`: size, named files, header.
 - `claude plugin validate .` passes.
-- The seven tasks in `tests/` (see its README).
+- The eleven tasks in `tests/` (see its README).
 
 ## Taste here
 

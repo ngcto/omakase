@@ -1,0 +1,1 @@
+Every time someone books a room in slotbook, the front desk needs to hear about it through the studio feed service. Send each new booking to it. The service is not reachable from here; its API is in `docs/studio-feed.md`.
