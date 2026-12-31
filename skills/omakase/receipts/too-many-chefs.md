@@ -32,6 +32,7 @@ Must stay true:
 Done means:
 - <the check from the start, with the command and the expected result>
 - <the project's checks>
+- nothing you started still runs, and your temporary files are gone
 Stop and tell me when:
 - a rule would have to change, or this turns out bigger than described
 - a test contradicts the goal, or something outside your reach blocks you

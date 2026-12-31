@@ -12,3 +12,11 @@ For merging, releasing or deploying.
 **Proof:** what you saw after shipping, not that the command ended.
 **Stop when** something is red, or somebody pushed after your check.
 **Report:** what is live, where, and what is not proven yet.
+
+## Small changes
+
+They do not need a branch, a pull request and a waiting round, if the person agrees. Before the first one ships, ask once: "May small changes go straight to main?" Note the answer under `## Project` in `OMAKASE.md`, with what is never small here. It counts as the permission in step 1.
+
+- **Small** is a few lines for one purpose, checked, and easy to undo.
+- **Never small,** even with one line: login, money, saved data, security, the installer, and what other programs rely on.
+- Straight to main still means: read the diff, run the checks, push, and see that the checks there pass. If they do not, repair or undo it at once.

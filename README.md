@@ -63,7 +63,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | [talk-human.md](skills/omakase/receipts/talk-human.md) | Buttons, errors, product pages, reports |
 | [the-menu.md](skills/omakase/receipts/the-menu.md) | READMEs and docs |
 | [talk-robot.md](skills/omakase/receipts/talk-robot.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
-| [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project) |
+| [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project), doggy-bag (bring notes over from another project) |
 
 ## What it remembers
 
@@ -75,6 +75,14 @@ Everything lies in your project. Commit it, so everybody has it.
 - `.omakase/docs/`: short indexes of library docs.
 
 All of it is short text files. Only the lead agent changes them. It fixes or deletes lines that are no longer true at the end of each task, and tells you. Change or delete any line yourself, too.
+
+Starting something new? Take your taste with you:
+
+```text
+/omakase bring over what fits from ../maki
+```
+
+It recommends what to bring and what to leave out, warns about what does not fit, and writes nothing until you say yes.
 
 ## License
 
