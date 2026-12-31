@@ -58,4 +58,4 @@ Only what they picked, in the forms and limits of `receipts/the-usual.md`, with 
 It is a copy: a later change in one project does not reach the other. Say so.
 
 **Proof:** read the notes here once as a new agent. Does each line make sense without knowing the other project?
-**Report:** a `Learned: ...` line for each one, and what stayed out.
+**Report:** the numbers that came over and what stayed out. Do not repeat the lines; they have just seen them.
