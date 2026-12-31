@@ -8,7 +8,7 @@
 | Looking around, writing code and tests, running checks | one cheaper worker, the same one for the whole task |
 | Review | a fresh agent that did not see how it was made, on another model if there is one |
 
-Which model is good at what: look in `~/.omakase/taste.md`. If it says nothing, start with the cheapest one that can use tools, and move up after a failure. Save what you learn there.
+Which model: what the person said in this chat, then `~/.omakase/taste.md`. If neither says anything, start with the cheapest one that can use tools, and move up after a failure. Do not move up past a model the person chose; tell them that it failed and what you suggest. Save what you learn about models there.
 
 ## The brief
 

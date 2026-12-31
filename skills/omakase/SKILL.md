@@ -15,6 +15,7 @@ If another agent sent you a brief, you are a worker: do the brief, nothing more,
 2. Say the goal in one sentence, and the smallest change that reaches it.
 3. Write down **how we will know it works**, before any work: a command, a number or something to look at. This is the most useful minute of the task.
 4. Pick **one** playbook below and read only that one.
+5. See if the person said who should do the work (section 3).
 
 When rules disagree: what the person says now, then the project, then their general taste, then this skill.
 
@@ -37,6 +38,20 @@ Use the first row that fits. For two wishes, do one after the other.
 ## 3. Lead
 
 You keep the plan, the unclear points and the final check. Others do the rest. Read `team.md` before you hand out work for the first time.
+
+**The person decides who works.** Read it from their message, in whatever words they use:
+
+| They say something like | Then |
+| --- | --- |
+| "use deepseek for the code", "opus reviews" | That model does that job |
+| "you're a strong model", or nothing about it | Work as below |
+| "you're a weak model", "be careful, you're small" | Work as below, and also: steps so small that each has its own check, copy how the project already does things, several tries for every hard step, and a review by another agent every time |
+| "you plan, opus decides the design" | Bring that model one prepared question, then follow its answer |
+| "alone", "no other agents" | Do all steps yourself |
+
+It holds for this chat. With "always" or "from now on" it goes into `taste.md`. If a model they named is not available, say so and name the one you use instead; never swap in silence. If they said anything about it, or you hand out work, start with one line, so that a misunderstanding shows at once: `Lead: me. Code: deepseek. Review: opus.`
+
+When they said nothing:
 
 - **Small change:** do it yourself. If the brief would be longer than the change, do not hand it out.
 - **Normal change:** one cheaper worker, early, with a good brief. Let it look around the code too.

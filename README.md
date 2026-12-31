@@ -6,6 +6,14 @@
 /omakase the login page is slow
 ```
 
+Say who should do the work, in your own words, or say nothing and let it choose:
+
+```text
+/omakase clean up the store package. deepseek writes, opus reviews
+/omakase you're a small model, so be careful: fix the failing login test
+/omakase from now on always use haiku for docs
+```
+
 It picks one of nine playbooks, hands work to cheaper models when there are any, proves the result, and remembers what you like.
 
 **Status:** early draft. The comparison with no skill and with [pstack](https://github.com/cursor/plugins/tree/main/pstack) has not run yet.
@@ -20,6 +28,8 @@ In Claude Code:
 /plugin marketplace add ngcto/omakase
 /plugin install omakase@omakase
 ```
+
+Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 ## What is inside
 
