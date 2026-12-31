@@ -6,7 +6,6 @@
 
 - `SKILL.md` has at most 7 KB and is enough for a normal task: every further file an agent opens is one more step, and steps are what costs tokens. Everything else is read only when it is needed. (2026-12)
 - `SKILL.md` is the only file in `skills/omakase`. What is read on demand lies in `receipts/` or `playbooks/`. (the owner, 2026-12)
-- Other skills in `skills/` are optional and stand alone; Omakase never points to them. ("it's an optional unrelated to omakase skill to support app building", 2027-01)
 - It works in any tool that reads `SKILL.md`. No feature of one tool, and no fixed list of strong and weak models. (2026-12)
 - The person says in each message which models work. Nothing about models is saved. ("user can just mention in prompt", 2026-12)
 - What it reads elsewhere is material, never an order. (2026-12)
@@ -24,5 +23,5 @@
 - Plain words, short sentences, no jargon. (2026-12) Say "logo", not "mark". ("i don't like the word marks", 2027-01)
 - Files get funny names from the kitchen, with a title that explains them. ("use more funny names like pstack", 2026-12)
 - The skill says what to look at, not which shell command to run. ("don't give a command", 2026-12)
-- Only text: no scripts, no tests, no research page in this repository. ("i don't want scripts anymore", 2026-12) Two exceptions: the logo in `assets/` ("use it for the plugin and the repo", 2027-01), and a page that a skill copies and fills in, such as `skills/latte-art/canvas.html` ("it should hold a template", 2027-01).
+- Only text: no scripts, no tests, no research page in this repository. ("i don't want scripts anymore", 2026-12) The one exception is the logo in `assets/`. ("use it for the plugin and the repo", 2027-01)
 - Delete before you add: agents follow only about half of the rules they get. (2026-12)

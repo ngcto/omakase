@@ -56,7 +56,7 @@ Or do it yourself, for all your projects:
 | omp | `omp plugin marketplace add ngcto/omakase`<br>`omp plugin install omakase@omakase` |
 | Pi | `pi install git:github.com/ngcto/omakase` |
 | Qwen Code | `qwen extensions install ngcto/omakase:omakase` |
-| OpenCode and others | `npx skills add ngcto/omakase --skill omakase -g` |
+| OpenCode and others | `npx skills add ngcto/omakase -g` |
 
 The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:omakase` in omp and Pi. An agent without skills can use it too: tell it to read `skills/omakase/SKILL.md` first.
 
@@ -76,18 +76,6 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 | [the-menu.md](skills/omakase/receipts/the-menu.md) | READMEs and docs |
 | [talk-robot.md](skills/omakase/receipts/talk-robot.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
 | [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project), doggy-bag (bring notes over from another project) |
-
-## Side dish: logos
-
-[latte-art](skills/latte-art/SKILL.md) is a second, optional skill for people who build apps. Omakase does not need it, and it does not need Omakase.
-
-```text
-/latte-art a logo for my recipe app
-```
-
-It collects ideas, drafts several logos and recommends one. You review them on a canvas and pick: in Doop or Figma, or on the [page it brings along](skills/latte-art/canvas.html). Then it redraws your pick with exact geometry. Use a strong model for it: small ones draw icons, not logos.
-
-The plugins bring it along. To get only this one: `npx skills add ngcto/omakase --skill latte-art -g`.
 
 ## What it remembers
 
