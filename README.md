@@ -31,7 +31,29 @@ What it does with a task:
 
 Omakase is one folder of text files, `skills/omakase`, in the open [Agent Skills](https://agentskills.io) format. It needs no program and no certain tool.
 
-For Codex, Cursor, Gemini CLI, OpenCode, Claude Code and many others:
+**Let your agent do it.** Paste this into the agent you use:
+
+```text
+Install the "omakase" skill for me, for all my projects:
+https://github.com/ngcto/omakase
+
+1. If it is already installed, update it. Do not add a second copy.
+2. If not, and your tool can install plugins from a marketplace,
+   add the marketplace ngcto/omakase and install omakase@omakase.
+3. Otherwise copy the whole folder skills/omakase from the repository
+   into your tool's global skills folder. If you do not know that folder,
+   look it up in your tool's docs. Do not guess.
+4. If your tool has no skills, copy the folder to ~/.agents/skills/omakase
+   and show me the line to add to my global rules, so that you read its
+   SKILL.md before a software task. Add it only when I say yes.
+
+Check that SKILL.md, receipts/ and playbooks/ are there, and that your tool
+lists the skill, if it can. Change nothing else, and do not start using it.
+Then tell me where it is, what I type to call it in this tool, and if I
+need a new chat first. If a step fails, stop and show me the error.
+```
+
+**Or do it yourself.** For Codex, Cursor, Gemini CLI, OpenCode, Claude Code and many others:
 
 ```sh
 npx skills add ngcto/omakase -g
