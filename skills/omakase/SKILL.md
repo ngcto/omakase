@@ -22,7 +22,7 @@ Every step sends the whole chat to the model again. One extra step costs more th
 
 ## 1. Start
 
-1. Look around in one step: the person's taste (`~/.omakase/taste.md`), the project's notes and rules (`.omakase/project.md`, `AGENTS.md`), what has changed lately, and which files there are. Notes are hints from another day: check one before you rely on it. Open more of `.omakase/` only if it is about this task.
+1. Look around in one step: the project's rules (`AGENTS.md`), the person's taste (`TASTE.md`), what lies in `.omakase/`, what has changed lately, and which files there are. If `.omakase/skills/` has a skill for this kind of work, use it. Search `.omakase/backlog.csv` for the part you will touch. Notes are hints from another day: check one before you rely on it.
 2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
 3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `receipts/wait-what.md` and ask first. Otherwise begin.
 4. Say two lines:
@@ -59,7 +59,7 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 | The same check failed twice | Stop fixing. Write down what all your tries assumed, and test that |
 | Still failing | Several independent tries: `receipts/too-many-chefs.md` |
 | It touches login, money, saved data or security | A fresh agent reviews it once: `receipts/too-many-chefs.md` |
-| New kind of work, no example in the code | `receipts/steal-like-a-chef.md` |
+| New kind of work, no example in the code, no skill for it | `receipts/steal-like-a-chef.md` |
 | You need something the project does not have | `receipts/dont-grow-the-rice.md` |
 | You write a product page or many texts for people | `receipts/talk-human.md` |
 | A README or docs | `receipts/the-menu.md` |
@@ -78,5 +78,5 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 
 1. In one step: the check, the project's checks, and the whole diff. Read it as a stranger.
 2. Go through the request wish by wish. Where did you choose something easier? Do what was asked, or tell the person. Correct guides that are now wrong.
-3. Did they state a rule for the future? Add it, in their words, to `.omakase/project.md` (this project) or `~/.omakase/taste.md` (everywhere). Did something fail that others will try again? `receipts/the-usual.md`. Otherwise write no notes.
+3. Did they state a rule for the future? Add it, in their words, under `## Omakase` in `TASTE.md` (how they like things) or in `AGENTS.md` (what must hold, how to check). A problem outside this task, or a try that did not help: one row in `.omakase/backlog.csv`. The forms are in `receipts/the-usual.md`. Otherwise write no notes.
 4. Report what a person needs, at most 15 lines: result, what you ran and saw, what is open or not proven.

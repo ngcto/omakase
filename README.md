@@ -56,7 +56,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, several tries at once |
 | [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and how |
 | [pics-or-it-didnt-happen.md](skills/omakase/receipts/pics-or-it-didnt-happen.md) | Ways to check any work, live or with a stand-in |
-| [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into playbooks for yours |
+| [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into skills for yours |
 | [dont-grow-the-rice.md](skills/omakase/receipts/dont-grow-the-rice.md) | Choose libraries, read and index their docs |
 | [the-usual.md](skills/omakase/receipts/the-usual.md) | What it learns, where, and what never |
 | [send-it-back.md](skills/omakase/receipts/send-it-back.md) | A second pair of eyes when no review bot is there |
@@ -67,8 +67,13 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 ## What it remembers
 
-- `~/.omakase/`: what you like, for every project. It stays on your computer.
-- `.omakase/` in a project: what must never break, how to check a change, what already failed, playbooks learned from good projects, and short indexes of library docs. Commit it, so everybody has it.
+Everything lies in your project. Commit it, so everybody has it.
+
+- `AGENTS.md`, in its own section: what must never break, and how to check a change.
+- `TASTE.md`, in its own section: what you like.
+- `.omakase/backlog.csv`: what is still to do, and what was tried and did not help.
+- `.omakase/skills/`: ways of working learned from good projects. Say "promote it" to move one to `.agents/skills`, or to your global skills.
+- `.omakase/docs/`: short indexes of library docs.
 
 All of it is short text files. Change or delete any line. Omakase tells you when it adds one.
 

@@ -14,6 +14,6 @@ Every piece of work can be checked somehow. Choose the way before you start. Tak
 - **See it fail once.** Run the check without your change, or with a mistake put in on purpose. A check that cannot fail proves nothing.
 - **A stand-in proves only your side.** Make it from real answers or the official docs, not from memory. Say in the report: "tested with a stand-in, not with the real service".
 - **Real accounts, money, messages to people:** only with permission, small, and never from a test.
-- **Keep it.** A check that will be needed again becomes a test, or a command under "Checks" in `.omakase/project.md`.
+- **Keep it.** A check that will be needed again becomes a test, or a command in the section `## Omakase` of `AGENTS.md`.
 
 Report what you ran and what you saw. If something stayed unproven, say so; never write "should work".
