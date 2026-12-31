@@ -38,6 +38,10 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 | [Teams of coding agents](https://arxiv.org/abs/2610.17471) | Cheap helpers that collect facts for a strong lead brought 48% of the gain for 14% of the extra cost. Several cheap writers made results worse | `guides/team.md`: many may look, one writes |
 | [Strong and weak together](https://arxiv.org/abs/2505.20182) | The best mix reached the strong model's level for about 60% of its cost | Lead mode |
 | [More rounds of review](https://arxiv.org/abs/2603.16244) | A second round brought 62% more false alarms | Review once |
+| [Specialist reviewers](https://arxiv.org/abs/2511.16708) | One judge split into four special roles was no better; three runs of the same judge beat the four, for less money. [A second study](https://arxiv.org/abs/2611.23283) also found one agent about as good as several | At most two reviewers, for two really different questions |
+| [Stories in pull requests](https://arxiv.org/abs/2612.36207) | "All tests passed, reviewed, safe to merge" in a description made two larger open models approve 14 to 15 points more bad code. Claude Sonnet did not fall for it. Hiding the description did not help either | The reviewer gets it, marked as claims |
+| [350 pull requests](https://arxiv.org/abs/2603.26130) | Models found only 15 to 31% of what people had found, and less when more text was put into the prompt | A short brief and a folder to look into, instead of pasted files |
+| [Who reviews whom](https://arxiv.org/abs/2607.21656) | Claude's review raised Codex drafts from 72 to 90%; Codex's review lowered Claude's from 91 to 83% | "Not much weaker than the writer" |
 | [AI reviewers](https://arxiv.org/abs/2611.33639) | Even a leading model at high effort accepted 41% of wrong changes | A review never replaces the check |
 
 ## Text for people

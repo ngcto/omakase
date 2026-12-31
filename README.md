@@ -60,6 +60,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | [libraries.md](skills/omakase/guides/libraries.md) | Choose libraries, read and index their docs |
 | [choose-models.md](skills/omakase/guides/choose-models.md) | Your models, their budget, and which one gets which job |
 | [memory.md](skills/omakase/guides/memory.md) | What it learns, where, and what never |
+| [review-pull-request.md](skills/omakase/guides/review-pull-request.md) | A second pair of eyes when no review bot is there |
 | [write-for-people.md](skills/omakase/guides/write-for-people.md) | Buttons, errors, product pages, reports |
 | [write-docs.md](skills/omakase/guides/write-docs.md) | READMEs and docs |
 | [write-for-agents.md](skills/omakase/guides/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
@@ -78,4 +79,4 @@ All of it is short text files. Change or delete any line. Omakase tells you when
 
 ## Thanks
 
-Inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack) and [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md), and written from what building [Maki](https://github.com/ngcto/maki) taught us.
+Inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack), [thermos](https://github.com/cursor/plugins/tree/main/thermos) (review) and [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md), and written from what building [Maki](https://github.com/ngcto/maki) taught us.
