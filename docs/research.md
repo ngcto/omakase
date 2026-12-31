@@ -40,6 +40,29 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 | [More rounds of review](https://arxiv.org/abs/2603.16244) | A second round brought 62% more false alarms | Review once |
 | [AI reviewers](https://arxiv.org/abs/2611.33639) | Even a leading model at high effort accepted 41% of wrong changes | A review never replaces the check |
 
+## Text for people
+
+| Source | Found | In Omakase |
+| --- | --- | --- |
+| [Nielsen Norman Group, 1997](https://www.nngroup.com/articles/how-users-read-on-the-web/) | 79% of the people tested scanned a new page, 16% read word by word. The same page became 58% more usable with half the words, 47% when easy to scan, 27% with facts instead of praise, 124% with all three. Old, but the best comparison we found | "Always" in `write-for-people.md` |
+| [Error messages](https://www.nngroup.com/articles/error-message-guidelines/), [GOV.UK](https://design-system.service.gov.uk/components/error-message/), [Apple](https://developer.apple.com/design/human-interface-guidelines/writing) | They agree: say what happened and how to go on, close to the place, without blame, codes, jokes, "oops" or "invalid" | The rows about errors |
+| [Confirmations](https://www.nngroup.com/articles/confirmation-dialog/), [button names](https://www.nngroup.com/articles/ok-cancel-or-cancel-ok/), [link names](https://www.nngroup.com/articles/learn-more-links/), [empty screens](https://www.nngroup.com/articles/empty-state-interface-design/), [labels inside fields](https://www.nngroup.com/articles/form-design-placeholders/) | Name the thing and what follows. A vague question gets an automatic yes | The other rows |
+| [GOV.UK on sentences](https://insidegovuk.blog.gov.uk/2014/08/04/sentence-length-why-25-words-is-our-limit/) | Longer than 25 words gets hard to follow | At most 25 words |
+| [Mozilla on translation](https://mozilla-l10n.github.io/documentation/localization/dev_best_practices.html) | Do not glue sentences together, use plural forms, leave 30% more room | The last line of "Interface" |
+| [What "slop" is](https://arxiv.org/abs/2612.41139) | Not certain words, but text that does not fit its place | Read the texts around it first; only a short list of words |
+| [Ads by models](https://arxiv.org/abs/2512.03373), 800 people | Against us: ads written by a model were preferred, 59% to 41%. It asked for preference, not for trust or understanding | Models may write selling text; facts stay a must |
+
+## Text for agents
+
+| Study | Found | In Omakase |
+| --- | --- | --- |
+| [Wording of a rule](https://arxiv.org/abs/2611.04367), one rule, 86 tasks | Claude Sonnet 5 followed it in 72% as "do this", 49% with a reason, 36% with "if", 17% as "do not". Opus 5: 78, 77, 64, 71. Two open models hardly followed any form | "Say what to do, straight out" |
+| [Because](https://doi.org/10.5281/zenodo.23896685), four tests, one author | Giving a reason: no clear result. No wording helped on average. Long skill descriptions at the end of a full list never reached the model | Reasons only where a rule has edges; the "when" first in a description |
+| [Errors of tools](https://arxiv.org/abs/2609.35381), five OpenAI models | Agents do what the error says. "Run this command" without a terminal: 45% of tasks saved; naming a tool they have: 84%. "Wait before retrying": 6%; naming the call to repeat: 88% | The row "Tool error" |
+| [APIs that suggest the repair](https://arxiv.org/abs/2606.05037), small test | 37 to 40 points more tasks solved on Claude models than with an explanation in words. No clear gain on a small OpenAI model | A field with the next call |
+| [Tool descriptions](https://arxiv.org/abs/2602.14878), 856 tools | 56% do not say clearly what the tool is for. Filling in everything: 5.9 points more solved, but 67% more steps, and worse in 17% of cases. Short versions often did as well | Two to five sentences |
+| [Anthropic on context](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Start with the least that works, and add for failures you saw | "Check" in `write-for-agents.md` |
+
 ## Memory
 
 | Study | Found | In Omakase |

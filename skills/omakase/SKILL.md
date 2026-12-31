@@ -60,6 +60,8 @@ You count as strong when nobody said otherwise. If you count as weak: smaller st
 | It touches login, money, saved data, security or deleting | A fresh agent reviews it once: `team.md` |
 | A kind of work that is new here, without an example in the code | `learn-from-others.md` |
 | You need something the project does not have yet | `libraries.md` before you write it or add it |
+| People will read it: buttons, errors, pages, docs | `write-for-people.md` |
+| An agent will read it: rules, prompts, tool descriptions and errors | `write-for-agents.md` |
 
 ## 4. Always
 
@@ -76,4 +78,4 @@ You count as strong when nobody said otherwise. If you count as weak: smaller st
 2. Read the request again, wish by wish. Where did you choose something else, because it was easier or seemed better? Do what was asked, or tell the person.
 3. Read the whole diff once as a stranger. Fix each guide that is now wrong.
 4. Learned something? `memory.md`. Mostly the answer is no.
-5. Report in at most 15 lines: result, what you ran and saw, what is open or not proven. For longer texts: `write-clearly.md`.
+5. Report in at most 15 lines: result, what you ran and saw, what is open or not proven.

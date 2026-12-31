@@ -32,7 +32,7 @@ Stopping with a good reason counts as done.
 Report: result, what you ran and saw, where you did something else than asked and why. At most 15 lines.
 ```
 
-Constraints in your head do not count: a limit that is not in the brief gets forgotten.
+Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `write-for-agents.md`.
 
 ## When the work comes back
 
