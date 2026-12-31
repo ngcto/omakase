@@ -47,6 +47,18 @@ node tasks/fix/check.mjs /tmp/fix-run /tmp/fix-report.json
 - **Memory:** without a skill the agent wrote the wish into AGENTS.md, and the next agent followed it as well. The own memory file has not shown an advantage yet.
 - The check for `refuse` first failed one run of pstack and one of Omakase, because they asked with "tell me" and without a question mark. Both had asked and touched nothing, so they count as passed and the check accepts "tell me" now.
 
+### One page instead of page and playbooks
+
+The same day, the same seven tasks three times each, with commit 91335d2: everything a normal task needs moved into `SKILL.md`, and one command shows the project at the start.
+
+| Per run, mean | No skill | Before | One page |
+| --- | --- | --- | --- |
+| Tokens | 354,000 | 485,000 | 391,000 |
+| Steps | 10.0 | 13.0 | 10.7 |
+| Minutes | 10.0 | 14.6 | 11.1 |
+
+20 of 21 passed. The one that failed (`taste`) changed the message but left "Error:" in front of it with a capital letter; one run without a skill and one with pstack failed in the same way.
+
 ### Reviewing a pull request
 
 2026-12-31, DeepSeek V4.1 Flash, high effort, one run each on six real pull requests of [Maki](https://github.com/ngcto/maki). A review bot had found bugs in them; six of those bugs were in the versions the agents saw.
