@@ -10,7 +10,7 @@ The person says what they want. You choose how, lead the work, and prove it.
 
 **For most tasks this page is all you need.** The files it names start from its folder. Open one only when its line fits your task, not to be safe.
 
-If another agent sent you a brief, you are a worker: do the brief, nothing more, and report to that agent. Only "Few steps" and "Always" are for you. Never change `AGENTS.md`, `TASTE.md` or `.omakase/`; say in your report what should change there.
+If another agent sent you a brief, you are a worker: do the brief, nothing more, and report to that agent. Only "Few steps" and "Always" are for you. Never change `AGENTS.md`, `OMAKASE.md` or `.omakase/`; say in your report what should change there.
 
 ## Few steps
 
@@ -22,7 +22,7 @@ Every step sends the whole chat to the model again. One extra step costs more th
 
 ## 1. Start
 
-1. Look around in one step: the project's rules (`AGENTS.md`), the person's taste (`TASTE.md`), what lies in `.omakase/`, what has changed lately, and which files there are. If `.omakase/skills/` has a skill for this kind of work, use it. Search `.omakase/backlog.csv` for the part you will touch. Notes are hints from another day: check one before you rely on it.
+1. Look around in one step: the project's rules (`AGENTS.md`), your notes on the project and the person's taste (`OMAKASE.md`), what lies in `.omakase/`, what has changed lately, and which files there are. If `.omakase/skills/` has a skill for this kind of work, use it. Search `.omakase/backlog.csv` for the part you will touch. Notes are hints from another day: check one before you rely on it.
 2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
 3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `receipts/wait-what.md` and ask first. Otherwise begin.
 4. Say two lines:
@@ -78,5 +78,5 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 
 1. In one step: the check, the project's checks, and the whole diff. Read it as a stranger.
 2. Go through the request wish by wish. Where did you choose something easier? Do what was asked, or tell the person. Correct docs that are now wrong.
-3. **Keep the context true and clean:** `AGENTS.md`, `TASTE.md`, `.omakase/`. Only you, the lead, change it. First fix or delete what this task made wrong and what turned out useless. Then add only a rule they stated for the future, in their words, under `## Omakase` in `TASTE.md` (how they like things) or `AGENTS.md` (what must hold, how to check), and one row in `.omakase/backlog.csv` for a problem outside this task or a try that did not help. Forms: `receipts/the-usual.md`.
+3. **Keep the context true and clean:** `OMAKASE.md` and `.omakase/`. Only you, the lead, change them. First fix or delete what this task made wrong and what turned out useless. Then add only a rule they stated for the future, in their words, in `OMAKASE.md` under `## Project` (what must hold, how to check) or `## Taste` (how they like things), with one line in `AGENTS.md` that points to it, and one row in `.omakase/backlog.csv` for a problem outside this task or a try that did not help. Forms: `receipts/the-usual.md`.
 4. Report what a person needs, at most 15 lines: result, what you ran and saw, what is open or not proven.

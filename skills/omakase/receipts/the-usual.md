@@ -10,13 +10,13 @@ Omakase keeps short notes, so that nobody has to be told the same thing twice. N
 
 | File | Holds | Limit |
 | --- | --- | --- |
-| `AGENTS.md`, section `## Omakase` | What must never break, and the commands that check a change | 30 lines |
-| `TASTE.md`, section `## Omakase` | What the person likes: writing, code style, looks, how to work | 40 lines |
+| `OMAKASE.md`, section `## Project` | What must never break, and the commands that check a change | 30 lines |
+| `OMAKASE.md`, section `## Taste` | What the person likes: writing, code style, looks, how to work | 40 lines |
 | `.omakase/backlog.csv` | What is still to do, and what was tried and did not help | 100 rows |
 | `.omakase/skills/<name>/SKILL.md` | How to do one kind of work here (`receipts/steal-like-a-chef.md`) | 40 lines each |
 | `.omakase/docs/<library>.md` | Where to look in a library's docs, and its traps (`receipts/dont-grow-the-rice.md`) | 40 lines each |
 
-`AGENTS.md` and `TASTE.md` lie at the root of the project. Make the file or the section if it is missing. Write only inside your section; what people wrote around it stays as it is, and counts more. The first line of your section in `AGENTS.md` is: "Read `TASTE.md` before you write code or text."
+`OMAKASE.md` lies at the root of the project. Make it when you have the first line for it. Agents find it through one line in `AGENTS.md`: "Read `OMAKASE.md` before you write code or text." Add that line if it is missing, and make `AGENTS.md` if there is none. Nothing else in `AGENTS.md` is yours: people wrote it, it counts more than your notes, and you do not repeat it in them.
 
 All of it is committed, so the whole team and every tool shares it. So nothing private goes in.
 
@@ -26,7 +26,7 @@ All of it is committed, so the whole team and every tool shares it. So nothing p
 | --- | --- |
 | The person says a rule ("always", "never", "I want", "stop doing") | Now, in their words |
 | The person corrects the same kind of thing a second time | Now |
-| One correction, or a guess about taste | Not yet. Add it to the end of your section in `TASTE.md`, under "Seen once" |
+| One correction, or a guess about taste | Not yet. Add it to the end of `## Taste`, under "Seen once" |
 | A problem you found that is not part of this task, or "later" from the person | In the backlog, as `open` |
 | A try that failed, with proof: a failing check, a measured slowdown, a change that was undone | In the backlog, as `dropped` |
 | A way of working from a well-known project, or a fact from official docs | In `skills/` or `docs/`, with its source, after it worked here |
@@ -66,7 +66,7 @@ At the end of every task, for the lines you read or that are about what you chan
 - **Done?** Delete the row from the backlog.
 - **Did it mislead you, or help nobody?** Fix it or delete it.
 
-A line people wrote outside your section is wrong: tell them, with the new wording. Do not change it yourself.
+A line in `AGENTS.md` is wrong: tell the person, with the new wording. Do not change it yourself.
 
 **Noise stays out:** what was done and when, progress, how the code works, praise, the same thing twice, "just in case". The test for each line: would the next agent do something wrong without it? If not, it goes.
 
@@ -77,4 +77,4 @@ A line people wrote outside your section is wrong: tell them, with the new wordi
 
 ## Tell the person
 
-End the report with `Learned: <the line>` for each new or changed line, and `Forgot: <the line>` for each deleted one. They can say no; then undo it. If they ask "what do you know about me?", show `TASTE.md`.
+End the report with `Learned: <the line>` for each new or changed line, and `Forgot: <the line>` for each deleted one. They can say no; then undo it. If they ask "what do you know about me?", show `## Taste`.

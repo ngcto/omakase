@@ -69,8 +69,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 Everything lies in your project. Commit it, so everybody has it.
 
-- `AGENTS.md`, in its own section: what must never break, and how to check a change.
-- `TASTE.md`, in its own section: what you like.
+- `OMAKASE.md`: what must never break, how to check a change, and what you like. One line in `AGENTS.md` points to it, so every agent finds it.
 - `.omakase/backlog.csv`: what is still to do, and what was tried and did not help.
 - `.omakase/skills/`: ways of working learned from good projects. Say "promote it" to move one to `.agents/skills`, or to your global skills.
 - `.omakase/docs/`: short indexes of library docs.
