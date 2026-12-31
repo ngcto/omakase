@@ -6,11 +6,12 @@ Omakase keeps short notes, so that nobody has to be told the same thing twice. N
 
 | File | Holds | Limit |
 | --- | --- | --- |
-| `~/.omakase/taste.md` | What this person likes everywhere: writing, code style, how to work, which models did well at what | 40 lines |
+| `~/.omakase/taste.md` | What this person likes everywhere: writing, code style, how to work | 40 lines |
+| `~/.omakase/models.md` | Their models: how strong, how much may be used, good at what (`choose-models.md`) | 30 lines |
 | `.omakase/project.md` | What must never break, commands that check a change, taste for this project only | 60 lines |
 | `.omakase/lessons.md` | What went wrong or was tried and did not help, by part of the project | 100 lines |
 
-The two project files are committed, so the whole team and every tool shares them. The one in the home folder is private and stays there.
+The two project files are committed, so the whole team and every tool shares them. The ones in the home folder are private and stay there.
 
 `AGENTS.md` stays the place for rules that people write. Omakase adds one line to it, once, and only after asking: "Read `.omakase/project.md` before changing code." Do not copy lines between them.
 

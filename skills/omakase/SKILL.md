@@ -11,11 +11,10 @@ If another agent sent you a brief, you are a worker: do the brief, nothing more,
 
 ## 1. Start
 
-1. Read what is already known: `~/.omakase/taste.md`, then `.omakase/project.md` in the project, then `AGENTS.md`. Search `.omakase/lessons.md` for the part you will touch. Missing files are fine.
+1. Read what is already known: `~/.omakase/taste.md` and `~/.omakase/models.md`, then `.omakase/project.md` in the project, then `AGENTS.md`. Search `.omakase/lessons.md` for the part you will touch. Missing files are fine.
 2. Say the goal in one sentence, and the smallest change that reaches it.
 3. Write down **how we will know it works**, before any work: a command, a number or something to look at. This is the most useful minute of the task.
 4. Pick **one** playbook below and read only that one.
-5. See if the person said who should do the work (section 3).
 
 When rules disagree: what the person says now, then the project, then their general taste, then this skill.
 
@@ -39,22 +38,18 @@ Use the first row that fits. For two wishes, do one after the other.
 
 You keep the plan, the unclear points and the final check. Others do the rest. Read `team.md` before you hand out work for the first time.
 
-**The person decides who works.** Read it from their message, in whatever words they use:
+**The person decides who works.** Read it from their message, in whatever words they use: which models, how strong each is, what it is good at, how much of it may be used, and whether you count as strong or weak. `choose-models.md` says how to save that and how to pick. Read it when they mention a model, and before you hand out work.
 
-| They say something like | Then |
-| --- | --- |
-| "use deepseek for the code", "opus reviews" | That model does that job |
-| "you're a strong model", or nothing about it | Work as below |
-| "you're a weak model", "be careful, you're small" | Work as below, and also: steps so small that each has its own check, copy how the project already does things, several tries for every hard step, and a review by another agent every time |
-| "you plan, opus decides the design" | Bring that model one prepared question, then follow its answer |
-| "alone", "no other agents" | Do all steps yourself |
+- **You count as strong** when nobody said otherwise.
+- **You count as weak:** make steps so small that each has its own check, copy how the project already does things, use several tries for every hard step, and let another agent review every time. For the design, bring a stronger model one prepared question if there is one.
+- **"Alone", "no other agents":** do all steps yourself.
 
-It holds for this chat. With "always" or "from now on" it goes into `taste.md`. If a model they named is not available, say so and name the one you use instead; never swap in silence. If they said anything about it, or you hand out work, start with one line, so that a misunderstanding shows at once: `Lead: me. Code: deepseek. Review: opus.`
+When you hand out work, or they said something about models, start with one line, so that a misunderstanding shows at once: `Lead: me. Code: deepseek. Review: opus.`
 
-When they said nothing:
+How much to hand out:
 
 - **Small change:** do it yourself. If the brief would be longer than the change, do not hand it out.
-- **Normal change:** one cheaper worker, early, with a good brief. Let it look around the code too.
+- **Normal change:** one worker, early, with a good brief. Let it look around the code too.
 - **No other model available:** do the steps yourself, in the same order.
 
 These safety nets depend on facts, not on how good you think you are:
