@@ -34,7 +34,7 @@ Omakase is one folder of text files, `skills/omakase`, in the open [Agent Skills
 Paste this into your agent:
 
 ```text
-Set up the omakase skill from https://github.com/ngcto/omakase for all my projects.
+Set up the omakase skill from https://github.com/ngcto/omakase, only for the agent you are. Ask me first: this project or all projects?
 ```
 
 Or do it yourself. For Codex, Cursor, Gemini CLI, OpenCode, Claude Code and many others:
