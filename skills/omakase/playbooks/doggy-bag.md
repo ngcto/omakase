@@ -16,6 +16,7 @@ It must be a project of this person or their team. For somebody else's, use `rec
 | Taste: writing, how to work, how they like code in general | Yes |
 | Taste about one language, library or kind of screen | Only if it is used here too |
 | "Must never break" | Only if the same thing exists here. Reword it for this project |
+| A permission, such as "small changes go straight to main" | No. It was given for that project. Ask for this one when it comes up |
 | Checks and commands | No. Find the ones of this project (`playbooks/mise-en-place.md`) |
 | A skill | If this kind of work comes up here. Change its example, paths and commands |
 | An index of library docs | If the same library is used here. Check the version |
