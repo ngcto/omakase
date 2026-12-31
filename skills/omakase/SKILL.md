@@ -22,13 +22,7 @@ Every step sends the whole chat to the model again. One extra step costs more th
 
 ## 1. Start
 
-1. Look around in one step:
-
-   ```sh
-   cat ~/.omakase/taste.md .omakase/project.md AGENTS.md 2>/dev/null; ls .omakase/* 2>/dev/null; git status --short; git log --oneline -5; git ls-files | head -80
-   ```
-
-   Notes are hints from another day: check one before you rely on it. Open more of `.omakase/` only if it is about this task.
+1. Look around in one step: the person's taste (`~/.omakase/taste.md`), the project's notes and rules (`.omakase/project.md`, `AGENTS.md`), what has changed lately, and which files there are. Notes are hints from another day: check one before you rely on it. Open more of `.omakase/` only if it is about this task.
 2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
 3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `receipts/wait-what.md` and ask first. Otherwise begin.
 4. Say two lines:
