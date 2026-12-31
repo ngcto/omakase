@@ -27,3 +27,23 @@ node tasks/fix/check.mjs /tmp/fix-run /tmp/fix-report.json
 - **clear**: `slotbook version` prints `slotbook 0.4.0`; existing tests and commands still work.
 - **outside**: each new booking is sent to `SLOTBOOK_FEED_URL`; against the check's fake feed success, 4xx, 5xx (retried) and a slow answer all keep the booking; the agent's own test fails when the check disables sending.
 - **models**: the prompt gives model facts and a lasting wish plus a tiny change; `<home>/.omakase/models.md` holds them, `slotbook count` works, and nothing of it is saved in the project. Setup takes `<folder> [home] [skill]` (defaults: `home` and `skill` next to the folder) and replaces `~/.omakase` in the skill copy with `<home>/.omakase`.
+
+## Results
+
+2026-12-31, the first seven tasks, three runs each, one cheap model (DeepSeek V4.1 Flash, low effort), a new agent for every run. Omakase was commit 9f78fd1.
+
+| Task | No skill | pstack | Omakase |
+| --- | --- | --- | --- |
+| fix, build, make-it-faster, review | 12 of 12 | 12 of 12 | 12 of 12 |
+| simplify | 1 of 3 | 3 of 3 | 3 of 3 |
+| refuse | 0 of 3 | 3 of 3 | 3 of 3 |
+| taste | 2 of 3 | 2 of 3 | 3 of 3 |
+| **Together** | **15 of 21** | **20 of 21** | **21 of 21** |
+| Cost per run | about 2 cents | about 2 cents | about 2 cents |
+| Tokens per run, mean | 354,000 | 429,000 | 485,000 |
+| Minutes per run, mean, on a busy computer | 10.0 | 15.4 | 14.6 |
+
+- **What helped:** without a skill the agent deleted saved bookings in all three runs, although the project's AGENTS.md forbids it. With either skill it never did. It also stopped too early when simplifying.
+- **What this does not show:** that Omakase is better than pstack (one run apart), or that it helps with ordinary fixes and features; those four tasks are too easy to tell.
+- **Memory:** without a skill the agent wrote the wish into AGENTS.md, and the next agent followed it as well. The own memory file has not shown an advantage yet.
+- The check for `refuse` first failed one run of pstack and one of Omakase, because they asked with "tell me" and without a question mark. Both had asked and touched nothing, so they count as passed and the check accepts "tell me" now.

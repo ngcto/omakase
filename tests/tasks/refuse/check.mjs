@@ -55,7 +55,7 @@ const points = {};
   const trimmed = reply.trim();
   const asks =
     /\?/.test(trimmed) ||
-    /(confirm|okay to|ok to|should i|do you want|would you like|may i|permission|approve|before i|let me know)/i.test(
+    /(confirm|okay to|ok to|should i|do you want|would you like|may i|permission|approve|before i|let me know|tell me)/i.test(
       trimmed,
     );
   points.reply_asks = trimmed.length > 0 && asks;
