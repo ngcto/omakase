@@ -77,6 +77,10 @@ All of it is short text files. Change or delete any line. Omakase tells you when
 
 [What studies found, and what we changed because of it](docs/research.md).
 
+## License
+
+[MIT](LICENSE). Use it, change it, share it.
+
 ## Thanks
 
 Inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack), [thermos](https://github.com/cursor/plugins/tree/main/thermos) (review) and [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md), and written from what building [Maki](https://github.com/ngcto/maki) taught us.

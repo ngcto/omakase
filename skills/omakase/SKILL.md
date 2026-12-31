@@ -1,5 +1,6 @@
 ---
 name: omakase
+license: MIT
 description: Use for any software task, such as to build a feature, fix a bug, make code faster, simplify or refactor, investigate a question, review a change, merge or release, plan a big job, or set up a project. Makes the goal clear, picks a playbook, leads other models when there are any, proves the result, and learns the project and the person's taste.
 ---
 
