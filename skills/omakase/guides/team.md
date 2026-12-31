@@ -9,7 +9,7 @@
 | Writing code and tests, running checks | **one** worker for the whole change. Several writers on connected code make a result that does not fit together |
 | Review | a fresh agent that did not see how it was made. Once, with proof for each problem. Not a much weaker model than the one that wrote it |
 
-Which model gets which job: `choose-models.md`.
+Which model gets which job: `guides/choose-models.md`.
 
 ## The brief
 
@@ -32,7 +32,7 @@ Stopping with a good reason counts as done.
 Report: result, what you ran and saw, where you did something else than asked and why. At most 15 lines.
 ```
 
-Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `write-for-agents.md`.
+Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `guides/write-for-agents.md`.
 
 ## When the work comes back
 

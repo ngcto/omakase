@@ -1,6 +1,6 @@
 # Write for agents
 
-For text that a model reads and acts on: briefs, project rules, skills, prompts, tool descriptions, tool errors. For text that a person reads: `write-for-people.md`.
+For text that a model reads and acts on: briefs, project rules, skills, prompts, tool descriptions, tool errors. For text that a person reads: `guides/write-for-people.md`.
 
 ## What is different
 
@@ -30,7 +30,7 @@ Capitals, "MUST" and "very important" have no proven use. If a rule is not follo
 
 | Text | Has to say |
 | --- | --- |
-| Brief | The form in `team.md` |
+| Brief | The form in `guides/team.md` |
 | Project rules | What must hold, and the commands that check it |
 | Skill | In the description: what it is for and when to use it, in the first words, since the end may get cut off. Inside: steps, and names of files to read only when needed |
 | Tool description | What it does, when to use it and when another tool, the form of each input, what comes back. Two to five sentences |

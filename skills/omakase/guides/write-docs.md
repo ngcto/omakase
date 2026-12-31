@@ -1,6 +1,6 @@
 # Write READMEs and docs
 
-First read "Always" and "Check" in `write-for-people.md`. This is what READMEs and docs need on top.
+First read "Always" and "Check" in `guides/write-for-people.md`. This is what READMEs and docs need on top.
 
 ## README
 

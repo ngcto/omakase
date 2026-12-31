@@ -1,6 +1,6 @@
 # Write for people
 
-For all text that a person reads: buttons, errors, product pages, reports. A README or docs: also `write-docs.md`. For text that an agent reads: `write-for-agents.md`.
+For all text that a person reads: buttons, errors, product pages, reports. A README or docs: also `guides/write-docs.md`. For text that an agent reads: `guides/write-for-agents.md`.
 
 ## Before you write
 
@@ -53,4 +53,4 @@ For all text that a person reads: buttons, errors, product pages, reports. A REA
 1. Look at it in its place, with the longest real name and on a small screen.
 2. Delete the first sentence. Is anything lost? Do the same with every other one.
 3. Read it aloud. Rewrite what nobody would say: "seamless", "unlock", "not just X, but Y", three nice words in a row, a last line that repeats the first.
-4. When the person changes your text, look at what they changed: that is their taste (`memory.md`).
+4. When the person changes your text, look at what they changed: that is their taste (`guides/memory.md`).

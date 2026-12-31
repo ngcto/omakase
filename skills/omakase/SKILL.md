@@ -9,13 +9,13 @@ The person says what they want. You choose how, lead the work, and prove it.
 
 If another agent sent you a brief, you are a worker: do the brief, nothing more, and report to that agent. Of this file, read only sections 4 and 5.
 
-File names here start from this folder. Read a file when a line below sends you there, not before.
+File names in this skill start from the folder of this file. Read a file when a line below sends you there, not before.
 
 ## 1. Start
 
 1. Read what is known, if it exists: `~/.omakase/taste.md`, then `.omakase/project.md` in the project. Search `.omakase/` for the part you will touch. Notes are hints: check that one still fits before you rely on it.
 2. Look at the code before you decide anything. Is it perhaps already as the person wants? Then say so and change nothing.
-3. **Could the person expect something else than you do?** Read `clear-goal.md` and ask before you build.
+3. **Could the person expect something else than you do?** Read `guides/clear-goal.md` and ask before you build.
 4. Write this card, and show it when you begin:
 
    ```text
@@ -24,7 +24,7 @@ File names here start from this folder. Read a file when a line below sends you 
    Check: <the command, number or look that will show it works>
    ```
 
-   There is always a check, on the real thing or with a stand-in: `prove-it.md`.
+   There is always a check, on the real thing or with a stand-in: `guides/prove-it.md`.
 5. Pick **one** playbook and read it.
 
 When rules disagree: what the person says now, then the project, then their taste, then this skill.
@@ -47,22 +47,22 @@ Use the first row that fits. For two wishes, do one after the other.
 
 ## 3. Lead
 
-You keep the goal, the plan and the final check. A small change you do yourself. For a normal one, one worker writes: read `team.md` first. Without other models, do the same steps alone.
+You keep the goal, the plan and the final check. A small change you do yourself. For a normal one, one worker writes: read `guides/team.md` first. Without other models, do the same steps alone.
 
-**The person decides who works:** which models, how strong each is, what for, how much, and whether you count as strong or weak. Read it from their words, whatever words they use. `choose-models.md` says how to save it and how to pick. When they said something about models, begin with one line: `Lead: me. Code: deepseek. Review: opus.`
+**The person decides who works:** which models, how strong each is, what for, how much, and whether you count as strong or weak. Read it from their words, whatever words they use. `guides/choose-models.md` says how to save it and how to pick. When they said something about models, begin with one line: `Lead: me. Code: deepseek. Review: opus.`
 
 You count as strong when nobody said otherwise. If you count as weak: smaller steps, each with its own check; copy how the project does things; several tries for a hard step.
 
 | When this happens | Do this |
 | --- | --- |
 | The same check failed twice | Stop fixing. Write down what all your tries assumed, and test that |
-| Still failing, and the step has a check | Several independent tries: `team.md` |
-| It touches login, money, saved data, security or deleting | A fresh agent reviews it once: `team.md` |
-| A kind of work that is new here, without an example in the code | `learn-from-others.md` |
-| You need something the project does not have yet | `libraries.md` before you write it or add it |
-| People will read it: buttons, errors, product pages | `write-for-people.md` |
-| It is a README or a page of docs | `write-docs.md` |
-| An agent will read it: rules, prompts, tool descriptions and errors | `write-for-agents.md` |
+| Still failing, and the step has a check | Several independent tries: `guides/team.md` |
+| It touches login, money, saved data, security or deleting | A fresh agent reviews it once: `guides/team.md` |
+| A kind of work that is new here, without an example in the code | `guides/learn-from-others.md` |
+| You need something the project does not have yet | `guides/libraries.md` before you write it or add it |
+| People will read it: buttons, errors, product pages | `guides/write-for-people.md` |
+| It is a README or a page of docs | `guides/write-docs.md` |
+| An agent will read it: rules, prompts, tool descriptions and errors | `guides/write-for-agents.md` |
 
 ## 4. Always
 
@@ -78,5 +78,5 @@ You count as strong when nobody said otherwise. If you count as weak: smaller st
 1. Run the check from the card and the project's checks. Look at the result yourself; somebody saying "done" is not a check.
 2. Read the request again, wish by wish. Where did you choose something else, because it was easier or seemed better? Do what was asked, or tell the person.
 3. Read the whole diff once as a stranger. Fix each guide that is now wrong.
-4. Learned something? `memory.md`. Mostly the answer is no.
+4. Learned something? `guides/memory.md`. Mostly the answer is no.
 5. Report in at most 15 lines: result, what you ran and saw, what is open or not proven.

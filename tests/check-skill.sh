@@ -9,13 +9,14 @@ largest=$(wc -c playbooks/*.md | grep -v total | sort -n | tail -1 | awk '{print
 total=$(($(wc -c <SKILL.md) + largest))
 [ "$total" -le 7168 ] || bad "SKILL.md and the largest playbook are $total bytes, at most 7168"
 
-for name in $(grep -rhoE '`(playbooks/)?[a-z-]+\.md`' . | tr -d '`' | sort -u); do
+for name in $(grep -rhoE '`([a-z]+/)?[a-z-]+\.md`' . | tr -d '`' | sort -u); do
   case "$name" in taste.md | models.md | project.md | lessons.md) continue ;; esac
   [ -f "$name" ] || bad "missing file: $name"
 done
-for file in *.md playbooks/*.md; do
-  [ "$file" = SKILL.md ] || grep -rqF "\`$file\`" SKILL.md team.md choose-models.md memory.md || bad "nothing points to $file"
+for file in guides/*.md playbooks/*.md; do
+  grep -rqF --exclude="$(basename "$file")" "\`$file\`" . || bad "nothing points to $file"
 done
+[ "$(find . -maxdepth 1 -type f)" = ./SKILL.md ] || bad "only SKILL.md belongs in this folder, other files go to guides/ or playbooks/"
 
 [ "$(sed -n 's/^name: //p' SKILL.md)" = "$(basename "$PWD")" ] || bad "name must equal the folder name"
 length=$(sed -n 's/^description: //p' SKILL.md | wc -m)

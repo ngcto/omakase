@@ -16,7 +16,7 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 
 | Study | Found | In Omakase |
 | --- | --- | --- |
-| [Ask, assume, implement](https://arxiv.org/abs/2612.46079) | Agents stay silent when the code suggests an answer, even if a wrong guess is costly. Once they had asked, 94 to 98% was built as wanted (DeepSeek and GLM) | `clear-goal.md`: a list of usual gaps, and "the code does it this way" is no answer |
+| [Ask, assume, implement](https://arxiv.org/abs/2612.46079) | Agents stay silent when the code suggests an answer, even if a wrong guess is costly. Once they had asked, 94 to 98% was built as wanted (DeepSeek and GLM) | `guides/clear-goal.md`: a list of usual gaps, and "the code does it this way" is no answer |
 | [Ambig-SWE](https://arxiv.org/abs/2502.13069) | Asking improved results on unclear tasks by up to 74%, but models are bad at noticing that a task is unclear | The question "could the person expect something else?" at every start |
 | [Specification satisficing](https://arxiv.org/abs/2611.16289) | Agents quietly choose something easier than asked. Listing such choices and checking them against the request: 5 to 7% more solved | Step 2 of "Finish" |
 
@@ -35,7 +35,7 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 | Study | Found | In Omakase |
 | --- | --- | --- |
 | [Scaling agent systems](https://arxiv.org/abs/2512.08296) | Several agents: up to 81% better on work that splits, up to 70% worse on work where each step needs the last | One writer for connected work |
-| [Teams of coding agents](https://arxiv.org/abs/2610.17471) | Cheap helpers that collect facts for a strong lead brought 48% of the gain for 14% of the extra cost. Several cheap writers made results worse | `team.md`: many may look, one writes |
+| [Teams of coding agents](https://arxiv.org/abs/2610.17471) | Cheap helpers that collect facts for a strong lead brought 48% of the gain for 14% of the extra cost. Several cheap writers made results worse | `guides/team.md`: many may look, one writes |
 | [Strong and weak together](https://arxiv.org/abs/2505.20182) | The best mix reached the strong model's level for about 60% of its cost | Lead mode |
 | [More rounds of review](https://arxiv.org/abs/2603.16244) | A second round brought 62% more false alarms | Review once |
 | [AI reviewers](https://arxiv.org/abs/2611.33639) | Even a leading model at high effort accepted 41% of wrong changes | A review never replaces the check |
@@ -44,7 +44,7 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 
 | Source | Found | In Omakase |
 | --- | --- | --- |
-| [Nielsen Norman Group, 1997](https://www.nngroup.com/articles/how-users-read-on-the-web/) | 79% of the people tested scanned a new page, 16% read word by word. The same page became 58% more usable with half the words, 47% when easy to scan, 27% with facts instead of praise, 124% with all three. Old, but the best comparison we found | "Always" in `write-for-people.md` |
+| [Nielsen Norman Group, 1997](https://www.nngroup.com/articles/how-users-read-on-the-web/) | 79% of the people tested scanned a new page, 16% read word by word. The same page became 58% more usable with half the words, 47% when easy to scan, 27% with facts instead of praise, 124% with all three. Old, but the best comparison we found | "Always" in `guides/write-for-people.md` |
 | [Error messages](https://www.nngroup.com/articles/error-message-guidelines/), [GOV.UK](https://design-system.service.gov.uk/components/error-message/), [Apple](https://developer.apple.com/design/human-interface-guidelines/writing) | They agree: say what happened and how to go on, close to the place, without blame, codes, jokes, "oops" or "invalid" | The rows about errors |
 | [Confirmations](https://www.nngroup.com/articles/confirmation-dialog/), [button names](https://www.nngroup.com/articles/ok-cancel-or-cancel-ok/), [link names](https://www.nngroup.com/articles/learn-more-links/), [empty screens](https://www.nngroup.com/articles/empty-state-interface-design/), [labels inside fields](https://www.nngroup.com/articles/form-design-placeholders/) | Name the thing and what follows. A vague question gets an automatic yes | The other rows |
 | [GOV.UK on sentences](https://insidegovuk.blog.gov.uk/2014/08/04/sentence-length-why-25-words-is-our-limit/) | Longer than 25 words gets hard to follow | At most 25 words |
@@ -75,7 +75,7 @@ We also read the READMEs of ten well-known tools. The useful ones say in the fir
 | [Errors of tools](https://arxiv.org/abs/2609.35381), five OpenAI models | Agents do what the error says. "Run this command" without a terminal: 45% of tasks saved; naming a tool they have: 84%. "Wait before retrying": 6%; naming the call to repeat: 88% | The row "Tool error" |
 | [APIs that suggest the repair](https://arxiv.org/abs/2606.05037), small test | 37 to 40 points more tasks solved on Claude models than with an explanation in words. No clear gain on a small OpenAI model | A field with the next call |
 | [Tool descriptions](https://arxiv.org/abs/2602.14878), 856 tools | 56% do not say clearly what the tool is for. Filling in everything: 5.9 points more solved, but 67% more steps, and worse in 17% of cases. Short versions often did as well | Two to five sentences |
-| [Anthropic on context](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Start with the least that works, and add for failures you saw | "Check" in `write-for-agents.md` |
+| [Anthropic on context](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Start with the least that works, and add for failures you saw | "Check" in `guides/write-for-agents.md` |
 
 ## Memory
 

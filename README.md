@@ -53,16 +53,16 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | File | What it does |
 | --- | --- |
 | [SKILL.md](skills/omakase/SKILL.md) | Start, pick a playbook, lead, rules, finish |
-| [team.md](skills/omakase/team.md) | Who does what, how to hand out work, several tries at once |
-| [clear-goal.md](skills/omakase/clear-goal.md) | When to ask first, and how |
-| [prove-it.md](skills/omakase/prove-it.md) | Ways to check any work, live or with a stand-in |
-| [learn-from-others.md](skills/omakase/learn-from-others.md) | Turn what good projects do into playbooks for yours |
-| [libraries.md](skills/omakase/libraries.md) | Choose libraries, read and index their docs |
-| [choose-models.md](skills/omakase/choose-models.md) | Your models, their budget, and which one gets which job |
-| [memory.md](skills/omakase/memory.md) | What it learns, where, and what never |
-| [write-for-people.md](skills/omakase/write-for-people.md) | Buttons, errors, product pages, reports |
-| [write-docs.md](skills/omakase/write-docs.md) | READMEs and docs |
-| [write-for-agents.md](skills/omakase/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
+| [team.md](skills/omakase/guides/team.md) | Who does what, how to hand out work, several tries at once |
+| [clear-goal.md](skills/omakase/guides/clear-goal.md) | When to ask first, and how |
+| [prove-it.md](skills/omakase/guides/prove-it.md) | Ways to check any work, live or with a stand-in |
+| [learn-from-others.md](skills/omakase/guides/learn-from-others.md) | Turn what good projects do into playbooks for yours |
+| [libraries.md](skills/omakase/guides/libraries.md) | Choose libraries, read and index their docs |
+| [choose-models.md](skills/omakase/guides/choose-models.md) | Your models, their budget, and which one gets which job |
+| [memory.md](skills/omakase/guides/memory.md) | What it learns, where, and what never |
+| [write-for-people.md](skills/omakase/guides/write-for-people.md) | Buttons, errors, product pages, reports |
+| [write-docs.md](skills/omakase/guides/write-docs.md) | READMEs and docs |
+| [write-for-agents.md](skills/omakase/guides/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
 | [playbooks/](skills/omakase/playbooks) | investigate, build, fix, make-it-faster, simplify, review, ship, big-job, set-up-a-project |
 
 ## What it remembers
