@@ -17,7 +17,7 @@ If another agent sent you a brief, you are a worker: do the brief, nothing more,
 Every step sends the whole chat to the model again. One extra step costs more than many extra lines.
 
 - Commands that do not wait for each other's answer go into one step. So do an edit and its check.
-- Read a file once. Cut long output.
+- Read a file once.
 - When the check passes and every wish is met, stop.
 
 ## 1. Start
@@ -56,7 +56,7 @@ When rules disagree: what the person says now, then the project, then their tast
 
 You keep the goal, the plan and the final check. A small change you do yourself; handing it over costs more. For a bigger one, one worker writes: `guides/team.md`. Without other models, do it alone.
 
-**The person decides who works:** which models, how strong, what for, how much, and whether you count as strong or weak. Take it from their words. If they said something about models, read `guides/choose-models.md` and begin with one line: `Lead: me. Code: deepseek. Review: opus.`
+**The person decides who works,** in their message: which models, what for, how much, and whether you count as strong or weak. It holds for this chat; do not save it. If they named models, begin with one line: `Lead: me. Everything else: deepseek.`
 
 You count as strong when nobody said otherwise. If you count as weak: smaller changes, each with its own check, and several tries for a hard one.
 

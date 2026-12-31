@@ -9,7 +9,15 @@
 | Writing code and tests, running checks | **one** worker for the whole change. Several writers on connected code make a result that does not fit together |
 | Review | a fresh agent that did not see how it was made. Once, with proof for each problem. Not a much weaker model than the one that wrote it |
 
-Which model gets which job: `guides/choose-models.md`.
+## Which model
+
+1. What the person said wins: "you orchestrate, spawn deepseek for other tasks" means that you plan and check, and deepseek does all the rest.
+2. Nothing said: a cheap model that can use tools gets everything with a clear brief. Design, unclear and risky work stays with a strong one.
+3. A model they called scarce or expensive: only for design, a step that failed twice, and the last review of something risky.
+4. A named model is not available: say which one you would use instead before you go on.
+5. It failed twice at the same job: give the job to a stronger one, or suggest that when the person chose the model.
+
+Medium effort is enough for most work. Give a new worker a brief instead of switching the model inside a chat.
 
 ## The brief
 

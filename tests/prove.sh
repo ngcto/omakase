@@ -62,7 +62,3 @@ run outside good
 run outside nothing
 run outside wrong
 run outside wrong-test
-run models good
-run models nothing
-run models wrong
-run models wrong-facts

@@ -13,10 +13,10 @@ Say who should do the work, in your own words, or say nothing and let it choose:
 ```text
 /omakase clean up the store package. deepseek writes, opus reviews
 /omakase you're a small model, so be careful: fix the failing login test
-/omakase opus is my best model but the quota is small. deepseek is unlimited, kimi is good at frontend
+/omakase you orchestrate. spawn deepseek for everything else
 ```
 
-It remembers your models, how much of each you want to spend and what each is good at, and picks one for each job.
+That counts for the chat you write it in. Nothing about your models is saved.
 
 What it does with a task:
 
@@ -53,12 +53,11 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | File | What it does |
 | --- | --- |
 | [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
-| [team.md](skills/omakase/guides/team.md) | Who does what, how to hand out work, several tries at once |
+| [team.md](skills/omakase/guides/team.md) | Who does what, which model, how to hand out work, several tries at once |
 | [clear-goal.md](skills/omakase/guides/clear-goal.md) | When to ask first, and how |
 | [prove-it.md](skills/omakase/guides/prove-it.md) | Ways to check any work, live or with a stand-in |
 | [learn-from-others.md](skills/omakase/guides/learn-from-others.md) | Turn what good projects do into playbooks for yours |
 | [libraries.md](skills/omakase/guides/libraries.md) | Choose libraries, read and index their docs |
-| [choose-models.md](skills/omakase/guides/choose-models.md) | Your models, their budget, and which one gets which job |
 | [memory.md](skills/omakase/guides/memory.md) | What it learns, where, and what never |
 | [review-pull-request.md](skills/omakase/guides/review-pull-request.md) | A second pair of eyes when no review bot is there |
 | [write-for-people.md](skills/omakase/guides/write-for-people.md) | Buttons, errors, product pages, reports |
@@ -68,7 +67,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 ## What it remembers
 
-- `~/.omakase/`: what you like and which models you have, for every project. It stays on your computer.
+- `~/.omakase/`: what you like, for every project. It stays on your computer.
 - `.omakase/` in a project: what must never break, how to check a change, what already failed, playbooks learned from good projects, and short indexes of library docs. Commit it, so everybody has it.
 
 All of it is short text files. Change or delete any line. Omakase tells you when it adds one.

@@ -9,7 +9,7 @@ total=$(wc -c <SKILL.md)
 [ "$total" -le 7168 ] || bad "SKILL.md has $total bytes, at most 7168"
 
 for name in $(grep -rhoE '`([a-z]+/)?[a-z-]+\.md`' . | tr -d '`' | sort -u); do
-  case "$name" in taste.md | models.md | project.md | lessons.md) continue ;; esac
+  case "$name" in taste.md | project.md | lessons.md) continue ;; esac
   [ -f "$name" ] || bad "missing file: $name"
 done
 for file in guides/*.md playbooks/*.md; do

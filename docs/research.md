@@ -117,9 +117,9 @@ READMEs, longer pages and texts without given facts are not tested yet.
 | Study | Found | In Omakase |
 | --- | --- | --- |
 | [TurnCost](https://arxiv.org/abs/2610.15093) | The number of steps explains 84% of the differences in cost, the size of tool output 4% | "Fewer steps" |
-| [Token reduction](https://arxiv.org/abs/2607.12161) | Cutting tool output by 38% made the bill 7% higher | Do not shorten output to save money |
+| [Token reduction](https://arxiv.org/abs/2607.12161) | Cutting tool output by 38% made the bill 7% higher | No rule to shorten output |
 | [A production agent](https://arxiv.org/abs/2612.11850) | Medium instead of high effort: 17 to 40% cheaper | Medium effort by default |
-| [Telling the budget](https://arxiv.org/abs/2611.21614) | Telling an agent its budget did not help | Give it a smaller job instead |
+| [Telling the budget](https://arxiv.org/abs/2611.21614) | Telling an agent its budget did not help | No rule to be economical |
 
 ## Libraries
 

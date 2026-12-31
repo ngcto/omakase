@@ -1,1 +1,0 @@
-From now on, always have opus review changes to saved data. About my models: opus is strong, but I only get a few uses a day; deepseek is weak and basically unlimited; kimi is weak, medium budget, and better at frontend. Also add a `slotbook count` command that prints how many bookings there are.

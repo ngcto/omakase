@@ -11,7 +11,6 @@ Omakase keeps short notes, so that nobody has to be told the same thing twice. N
 | File | Holds | Limit |
 | --- | --- | --- |
 | `~/.omakase/taste.md` | What this person likes everywhere: writing, code style, how to work | 40 lines |
-| `~/.omakase/models.md` | Their models: how strong, how much may be used, good at what (`guides/choose-models.md`) | 30 lines |
 | `.omakase/project.md` | What must never break, commands that check a change, taste for this project only | 60 lines |
 | `.omakase/lessons.md` | What went wrong or was tried and did not help, by part of the project | 100 lines |
 | `.omakase/playbooks/` | How to do one kind of work here, learned from well-known projects (`guides/learn-from-others.md`) | 40 lines each |
@@ -35,7 +34,7 @@ The project files are committed, so the whole team and every tool shares them. T
 
 If a test, a type or a lint can hold the rule, add that instead. It cannot be overlooked.
 
-Never write secrets, account names or personal data.
+Never write secrets, account names or personal data, or which models should work: people say that each time.
 
 ## How a line looks
 
