@@ -5,9 +5,8 @@ cd "$(dirname "$0")/../skills/omakase"
 fail=0
 bad() { echo "$1"; fail=1; }
 
-largest=$(wc -c playbooks/*.md | grep -v total | sort -n | tail -1 | awk '{print $1}')
-total=$(($(wc -c <SKILL.md) + largest))
-[ "$total" -le 7168 ] || bad "SKILL.md and the largest playbook are $total bytes, at most 7168"
+total=$(wc -c <SKILL.md)
+[ "$total" -le 7168 ] || bad "SKILL.md has $total bytes, at most 7168"
 
 for name in $(grep -rhoE '`([a-z]+/)?[a-z-]+\.md`' . | tr -d '`' | sort -u); do
   case "$name" in taste.md | models.md | project.md | lessons.md) continue ;; esac

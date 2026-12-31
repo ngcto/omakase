@@ -21,11 +21,11 @@ It remembers your models, how much of each you want to spend and what each is go
 What it does with a task:
 
 1. If the goal is not clear yet, it asks first, with a suggestion for each question. Clear and small tasks just start.
-2. It picks one of nine playbooks and decides how to check the result, on the real thing or with a stand-in.
+2. It picks the way to work that fits, and decides how to check the result, on the real thing or with a stand-in.
 3. For new kinds of work it looks at how well-known projects do it, and uses established libraries instead of writing its own.
 4. It hands work to cheaper models when there are any, checks what comes back, and remembers what you like.
 
-**Status:** early draft. The comparison with no skill and with [pstack](https://github.com/cursor/plugins/tree/main/pstack) has not run yet.
+**Status:** early draft. In a first small test a cheap model passed 15 of 21 runs without a skill, 20 with [pstack](https://github.com/cursor/plugins/tree/main/pstack) and 21 with Omakase, which used more tokens than no skill: [results](tests/README.md#results).
 
 ## Install
 
@@ -52,7 +52,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 | File | What it does |
 | --- | --- |
-| [SKILL.md](skills/omakase/SKILL.md) | Start, pick a playbook, lead, rules, finish |
+| [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
 | [team.md](skills/omakase/guides/team.md) | Who does what, how to hand out work, several tries at once |
 | [clear-goal.md](skills/omakase/guides/clear-goal.md) | When to ask first, and how |
 | [prove-it.md](skills/omakase/guides/prove-it.md) | Ways to check any work, live or with a stand-in |
@@ -64,7 +64,7 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | [write-for-people.md](skills/omakase/guides/write-for-people.md) | Buttons, errors, product pages, reports |
 | [write-docs.md](skills/omakase/guides/write-docs.md) | READMEs and docs |
 | [write-for-agents.md](skills/omakase/guides/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
-| [playbooks/](skills/omakase/playbooks) | investigate, build, fix, make-it-faster, simplify, review, ship, big-job, set-up-a-project |
+| [playbooks/](skills/omakase/playbooks) | For larger work: ship, big-job, set-up-a-project |
 
 ## What it remembers
 

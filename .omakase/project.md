@@ -4,7 +4,7 @@ The goal, in the owner's words: "even mid-tier models can work better, stronger 
 
 ## Must never break
 
-- A task reads `SKILL.md` and one playbook, together at most 7 KB. Everything else is read only when it is needed.
+- `SKILL.md` has at most 7 KB and is enough for a normal task: every further file an agent opens is one more step, and steps are what costs tokens (`tests/README.md`). Everything else is read only when it is needed.
 - `SKILL.md` is the only file in `skills/omakase`. What is read on demand lies in `guides/` or `playbooks/`. (the owner, 2026-12)
 - It works in any tool that reads `SKILL.md`. No feature of one tool, and no fixed list of strong and weak models. Model names appear only as examples of what a person may say.
 - The person decides which models work and whether the main one counts as strong or weak. The skill reads that from their message.

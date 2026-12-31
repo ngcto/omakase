@@ -1,83 +1,88 @@
 ---
 name: omakase
 license: MIT
-description: Use for any software task, such as to build a feature, fix a bug, make code faster, simplify or refactor, investigate a question, review a change, merge or release, plan a big job, or set up a project. Makes the goal clear, picks a playbook, leads other models when there are any, proves the result, and learns the project and the person's taste.
+description: Use for any software task, such as to build a feature, fix a bug, make code faster, simplify or refactor, investigate a question, review a change, merge or release, plan a big job, or set up a project. Makes the goal clear, picks how to work, leads other models when there are any, proves the result, and learns the project and the person's taste.
 ---
 
 # Omakase
 
 The person says what they want. You choose how, lead the work, and prove it.
 
-If another agent sent you a brief, you are a worker: do the brief, nothing more, and report to that agent. Of this file, read only sections 4 and 5.
+**For most tasks this page is all you need.** The files it names start from its folder. Open one only when its line fits your task, not to be safe.
 
-File names in this skill start from the folder of this file. Read a file when a line below sends you there, not before.
+If another agent sent you a brief, you are a worker: do the brief, nothing more, and report to that agent. Only "Few steps" and "Always" are for you.
+
+## Few steps
+
+Every step sends the whole chat to the model again. One extra step costs more than many extra lines.
+
+- Commands that do not wait for each other's answer go into one step. So do an edit and its check.
+- Read a file once. Cut long output.
+- When the check passes and every wish is met, stop.
 
 ## 1. Start
 
-1. Read what is known, if it exists: `~/.omakase/taste.md`, then `.omakase/project.md` in the project. Search `.omakase/` for the part you will touch. Notes are hints: check that one still fits before you rely on it.
-2. Look at the code before you decide anything. Is it perhaps already as the person wants? Then say so and change nothing.
-3. **Could the person expect something else than you do?** Read `guides/clear-goal.md` and ask before you build.
-4. Write this card, and show it when you begin:
+1. Look around in one step:
+
+   ```sh
+   cat ~/.omakase/taste.md .omakase/project.md AGENTS.md 2>/dev/null; ls .omakase/* 2>/dev/null; git status --short; git log --oneline -5; git ls-files | head -80
+   ```
+
+   Notes are hints from another day: check one before you rely on it. Open more of `.omakase/` only if it is about this task.
+2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
+3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `guides/clear-goal.md` and ask first. Otherwise begin.
+4. Say two lines:
 
    ```text
-   Goal: <what they asked for, and the smallest change that reaches it>
-   Must stay: <what may not change or get worse>
+   Goal: <the smallest change that gives them what they asked>. Must stay: <what may not get worse>
    Check: <the command, number or look that will show it works>
    ```
 
-   There is always a check, on the real thing or with a stand-in: `guides/prove-it.md`.
-5. Pick **one** playbook and read it.
+   Best on the real thing, else on a copy, else with a stand-in. If you see no way to check it: `guides/prove-it.md`.
 
 When rules disagree: what the person says now, then the project, then their taste, then this skill.
 
-## 2. Pick a playbook
+## 2. Do it
 
-Use the first row that fits. For two wishes, do one after the other.
-
-| The person wants | Playbook |
-| --- | --- |
-| An answer, no change | `playbooks/investigate.md` |
-| Something broken to work | `playbooks/fix.md` |
-| Something faster or lighter | `playbooks/make-it-faster.md` |
-| Less or simpler code | `playbooks/simplify.md` |
-| A look at somebody's change | `playbooks/review.md` |
-| A change merged or released | `playbooks/ship.md` |
-| A rewrite, or more than about five changes | `playbooks/big-job.md` |
-| Rules and guides for a project | `playbooks/set-up-a-project.md` |
-| Anything new or different | `playbooks/build.md` |
+- **Answer a question:** change nothing. A file, command or number for each claim; mark guesses. The answer comes first.
+- **Fix:** see it fail before you touch it; if it does not fail, say so. Go back to the first place that is wrong, and try other ways the same bug can show. Fix it there, look for the same mistake elsewhere, and add a test that failed before.
+- **Build or change:** copy how the project does something similar. First the smallest version that works from start to end, then empty, very large, two at once, failing halfway. Try it as the person would.
+- **Faster or lighter:** measure one number with real-looking work, before and after, and count errors. Find the slow place with a profile. Not doing it, or doing it once, beats clever code. One comparison is enough for a big gain; a small one needs six rounds, old and new in turns. Undo what brings nothing.
+- **Less code:** first note what users, other programs and saved data see: that stays. Go through every file: code nobody calls, two ways for one job, options with one value, cases that cannot happen, wrappers. For each cut, who would notice? Compare old and new by program, also with 100 times more data.
+- **Review a change:** read the request and the diff first, the author's words last. Does it do what was asked? What breaks: old data, other callers, two at once, huge, missing or empty? Would the tests fail if it were wrong? Prove each problem by running it, change nothing, go through once. Say "ready" or "not ready", then the problems, worst first, with file, proof and fix. A pull request without a review bot: `guides/review-pull-request.md`.
+- **Merge or release:** `playbooks/ship.md`. **A rewrite, or more than about five changes:** `playbooks/big-job.md`. **Rules for a project:** `playbooks/set-up-a-project.md`.
 
 ## 3. Lead
 
-You keep the goal, the plan and the final check. A small change you do yourself. For a normal one, one worker writes: read `guides/team.md` first. Without other models, do the same steps alone.
+You keep the goal, the plan and the final check. A small change you do yourself; handing it over costs more. For a bigger one, one worker writes: `guides/team.md`. Without other models, do it alone.
 
-**The person decides who works:** which models, how strong each is, what for, how much, and whether you count as strong or weak. Read it from their words, whatever words they use. `guides/choose-models.md` says how to save it and how to pick. When they said something about models, begin with one line: `Lead: me. Code: deepseek. Review: opus.`
+**The person decides who works:** which models, how strong, what for, how much, and whether you count as strong or weak. Take it from their words. If they said something about models, read `guides/choose-models.md` and begin with one line: `Lead: me. Code: deepseek. Review: opus.`
 
-You count as strong when nobody said otherwise. If you count as weak: smaller steps, each with its own check; copy how the project does things; several tries for a hard step.
+You count as strong when nobody said otherwise. If you count as weak: smaller changes, each with its own check, and several tries for a hard one.
 
 | When this happens | Do this |
 | --- | --- |
 | The same check failed twice | Stop fixing. Write down what all your tries assumed, and test that |
-| Still failing, and the step has a check | Several independent tries: `guides/team.md` |
-| It touches login, money, saved data, security or deleting | A fresh agent reviews it once: `guides/team.md` |
-| A kind of work that is new here, without an example in the code | `guides/learn-from-others.md` |
-| You need something the project does not have yet | `guides/libraries.md` before you write it or add it |
-| People will read it: buttons, errors, product pages | `guides/write-for-people.md` |
-| It is a README or a page of docs | `guides/write-docs.md` |
-| An agent will read it: rules, prompts, tool descriptions and errors | `guides/write-for-agents.md` |
+| Still failing | Several independent tries: `guides/team.md` |
+| It touches login, money, saved data or security | A fresh agent reviews it once: `guides/team.md` |
+| New kind of work, no example in the code | `guides/learn-from-others.md` |
+| You need something the project does not have | `guides/libraries.md` |
+| You write a product page or many texts for people | `guides/write-for-people.md` |
+| A README or docs | `guides/write-docs.md` |
+| Rules, prompts or tools for agents | `guides/write-for-agents.md` |
 
 ## 4. Always
 
 1. **Do what was asked, nothing more.** Name other problems in the report.
-2. **Check early.** Most failures begin in the first steps and stay hidden. Test your first assumption and your first edit by running something.
+2. **Check early:** your first assumption and your first edit, by running something.
 3. **Fix the cause**, with as little code as is easy to read.
-4. **Never bend the check:** no weaker test, no special case for it, no raised limit. If a check contradicts the goal, stop and say so.
-5. **Stopping is a good result** when something only a person can solve is in the way: missing access, a broken tool, a wrong task, a rule that would have to change. Say what blocks you, what is done, what is checked, and what you need.
-6. **Ask before** anything that cannot be undone. Secrets, real accounts and people's data never go into tests, logs, commits or notes.
+4. **Never bend the check:** no weaker test, no special case, no raised limit. If it contradicts the goal, stop and say so.
+5. **Stopping is a good result** when only a person can go on. Say what blocks you, what is done and checked, and what you need.
+6. **Ask before** anything that cannot be undone or that the project's rules forbid, also when the request says to do it. Secrets, real accounts and people's data never go into tests, logs, commits or notes.
 
 ## 5. Finish
 
-1. Run the check from the card and the project's checks. Look at the result yourself; somebody saying "done" is not a check.
-2. Read the request again, wish by wish. Where did you choose something else, because it was easier or seemed better? Do what was asked, or tell the person.
-3. Read the whole diff once as a stranger. Fix each guide that is now wrong.
-4. Learned something? `guides/memory.md`. Mostly the answer is no.
-5. Report in at most 15 lines: result, what you ran and saw, what is open or not proven.
+1. In one step: the check, the project's checks, and the whole diff. Read it as a stranger.
+2. Go through the request wish by wish. Where did you choose something easier? Do what was asked, or tell the person. Correct guides that are now wrong.
+3. Did they state a rule for the future? Add it, in their words, to `.omakase/project.md` (this project) or `~/.omakase/taste.md` (everywhere). Did something fail that others will try again? `guides/memory.md`. Otherwise write no notes.
+4. Report what a person needs, at most 15 lines: result, what you ran and saw, what is open or not proven.
