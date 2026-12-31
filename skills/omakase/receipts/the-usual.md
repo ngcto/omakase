@@ -4,7 +4,7 @@ Omakase keeps short notes, so that nobody has to be told the same thing twice. N
 
 **Using a note:** it is a hint from another day. Check that it fits this task and is still true. If it is wrong, fix or delete it now.
 
-**Writing a note:** after the task, never before or during it.
+**Writing a note:** after the task, never before or during it. **Only the lead writes.** Workers report what should change; the lead checks it and writes it, or not. Several writers make doubles and contradictions.
 
 ## Where
 
@@ -58,7 +58,17 @@ date,part,status,what,proof
 - `dropped`: do not try it again, unless the reason is gone.
 - Search it for the part you work on; do not read all of it.
 
-## Keep it small
+## Keep it up to date and clean
+
+At the end of every task, for the lines you read or that are about what you changed:
+
+- **Still true?** A command, file, name or limit that changed gets fixed in the same change as the code. A line about something that is gone goes too.
+- **Done?** Delete the row from the backlog.
+- **Did it mislead you, or help nobody?** Fix it or delete it.
+
+A line people wrote outside your section is wrong: tell them, with the new wording. Do not change it yourself.
+
+**Noise stays out:** what was done and when, progress, how the code works, praise, the same thing twice, "just in case". The test for each line: would the next agent do something wrong without it? If not, it goes.
 
 - Rewrite the old line instead of adding a second one about the same thing.
 - A new wish that contradicts an old line replaces it.
@@ -67,4 +77,4 @@ date,part,status,what,proof
 
 ## Tell the person
 
-End the report with `Learned: <the line>` for each new or changed line. They can say no; then delete it. If they ask "what do you know about me?", show `TASTE.md`.
+End the report with `Learned: <the line>` for each new or changed line, and `Forgot: <the line>` for each deleted one. They can say no; then undo it. If they ask "what do you know about me?", show `TASTE.md`.

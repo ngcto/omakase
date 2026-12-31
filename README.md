@@ -75,7 +75,7 @@ Everything lies in your project. Commit it, so everybody has it.
 - `.omakase/skills/`: ways of working learned from good projects. Say "promote it" to move one to `.agents/skills`, or to your global skills.
 - `.omakase/docs/`: short indexes of library docs.
 
-All of it is short text files. Change or delete any line. Omakase tells you when it adds one.
+All of it is short text files. Only the lead agent changes them. It fixes or deletes lines that are no longer true at the end of each task, and tells you. Change or delete any line yourself, too.
 
 ## License
 

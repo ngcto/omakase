@@ -26,7 +26,7 @@ Hand over early, before you have read half the project yourself. Say what must b
 ```text
 Goal: <what the person confirmed, and why they want it>
 Read first: <AGENTS.md, TASTE.md, and the fitting file in .omakase/skills or .omakase/docs>
-Where: <files or package>. Do not change anything outside it.
+Where: <files or package>. Do not change anything outside it, and never AGENTS.md, TASTE.md or .omakase/.
 Must stay true:
 - <behaviour, limits, "must not get slower with longer input">
 Done means:
@@ -37,7 +37,7 @@ Stop and tell me when:
 - a test contradicts the goal, or something outside your reach blocks you
 - the same check fails after two different fixes
 Stopping with a good reason counts as done.
-Report: result, what you ran and saw, where you did something else than asked and why. At most 15 lines.
+Report: result, what you ran and saw, where you did something else than asked and why, what should change in the notes. At most 15 lines.
 ```
 
 Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `receipts/talk-robot.md`.
@@ -48,6 +48,7 @@ Constraints in your head do not count: a limit that is not in the brief gets for
 2. Run the check yourself.
 3. Try one thing the worker did not: much bigger input, empty input, or a comparison of old and new by program.
 4. Send back all problems in one message, to the same worker.
+5. Changes to the notes are yours alone. Undo a worker's, check what the report suggests, and write what passes (`receipts/the-usual.md`).
 
 After two rounds, do it yourself or change the model.
 

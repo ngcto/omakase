@@ -9,7 +9,7 @@ For a rewrite, a migration, or more than about five changes.
 5. Time the checks. Every part and every merge waits for them, so make slow ones faster first, for example by running again only what a change can affect.
 6. Work through the parts with `receipts/too-many-chefs.md`. Side by side only for parts that do not touch each other; more than three writers at once cost more than they bring.
 7. After each part: the lead merges, measures again, and fixes the next plan with what you learned.
-8. Keep one notes file outside the chat: goal, decisions with the person's words, state of each part, what is waiting for whom. Read it again after every break.
+8. Keep one notes file outside the chat: goal, decisions with the person's words, state of each part, what is waiting for whom. Only the lead writes it. Rewrite it after each part instead of adding to it, and take out what is finished. Read it again after every break.
 
 **Proof:** the numbers from step 1, before and after, on the finished whole.
 **Stop when** a part shows that the plan is wrong. Change the plan first. Ask the person if the goal changes.
