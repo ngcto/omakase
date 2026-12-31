@@ -14,5 +14,6 @@ For a change that somebody else made. Best done by an agent that did not write i
 4. Rerun at least one claim from the author's report.
 
 **Proof:** for each problem, the command or input that shows it.
-**Stop when** the list is empty or only taste is left. Do not invent problems to look useful.
+**Stop when** you have gone through it once. A second round over the same change mostly invents problems. An empty list is a good result.
+A review never replaces the check: good reviewers also let wrong changes pass.
 **Report:** "ready" or "not ready" first. Then only what has to change, worst first, each with file, proof and a way to fix it.

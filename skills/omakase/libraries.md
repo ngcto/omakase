@@ -11,7 +11,7 @@ Take the first one that does the job:
 
 Write your own only with a reason you can name: a few lines are enough, a measured gain in speed or size, or no good library fits. "I can write that" is no reason, least of all for security, dates, text formats or protocols.
 
-**Well-established** means all of these: made by a known team or used by many known projects, released or repaired in the last year, good docs, a licence that fits. Check it at the source, not from memory, and compare the exact name: false packages have similar names. **Never add a small unknown library.** Then write it yourself, or ask.
+**Well-established** means all of these: made by a known team or used by many known projects, released or repaired in the last year, good docs, a licence that fits. Check it at the source, not from memory: models invent about one package name in 25, and some of those names have held malware. Compare the exact name on the library's own site. **Never add a small unknown library.** Then write it yourself, or ask.
 
 A new library stays for years. Say which one, why, and what else you looked at, and ask first, unless the person left the choice to you.
 
@@ -19,7 +19,7 @@ A new library stays for years. Say which one, why, and what else you looked at, 
 
 1. Read the official docs for **the version this project uses**. Your memory is often of an older one.
 2. Look for what the makers offer to agents: `llms.txt` on the docs site, a skill or guide in the package or repository, an official MCP server. Take it only from the makers, read it before you use it, and ask before you install anything.
-3. Try the unclear part in a few lines.
+3. Run a few lines before you build on it. Old habits come through even when you have read the new docs.
 
 ## Keep a short index
 

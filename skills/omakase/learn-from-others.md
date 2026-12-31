@@ -12,7 +12,7 @@ Well-known projects have already solved most problems. Look at them before you i
 3. Read the few files that answer the question, at one fixed version. Look at how it is built up, how the code is written, how hard cases are handled, and how it is tested.
 4. Look for what they **agree** on, and why. One project's habit is not a rule. Ways that huge teams need are often wrong for a small project.
 5. Adapt it: this project's rules and the person's taste win. If it would change how the project is built, ask first.
-6. Try it on the task at hand. Write it down only when it worked.
+6. Try it on the task at hand. Write it down **after** the task, and only when it worked. Notes that agents write before they have done the work make results worse, not better.
 
 ## The playbook
 
@@ -22,12 +22,13 @@ Well-known projects have already solved most problems. Look at them before you i
 # Testing streams
 For: tests of anything that answers piece by piece.
 Do: 1. ... 2. ... 3. ...
+Check: <the command that shows it was done right>
 Example here: <file in this project>
 Not taken over: <what they do and we do not, and why>
 From: <project, file, version>, <project, file, version> (2026-12)
 ```
 
-Change the file when a task shows something better. Delete it when it did not help twice.
+Steps and commands, not explanations: short ones help, long ones do not. Write only what you ran or saw; a wrong "fact" in here will be believed. Change the file when a task shows something better. Delete it when it did not help twice.
 
 ## Be careful
 

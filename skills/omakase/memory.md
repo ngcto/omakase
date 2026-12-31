@@ -2,6 +2,10 @@
 
 Omakase keeps short notes, so that nobody has to be told the same thing twice. Notes can also do harm: a wrong or useless line makes every later task worse. So the bar for writing is high.
 
+**Using a note:** it is a hint from another day. Check that it fits this task and is still true. If it is wrong, fix or delete it now.
+
+**Writing a note:** after the task, never before or during it.
+
 ## Where
 
 | File | Holds | Limit |
@@ -40,7 +44,7 @@ Never write secrets, account names or personal data.
 - [store] Text that points into the read buffer was tried: saved 15 MB, could show one chat in another. Do not retry. (2026-12)
 ```
 
-One line: the rule, then why or whose words, then the month. Lessons start with the part of the project in brackets, so that a search finds them.
+One line: the rule, then why or whose words, then the month. For a lesson, add the command or the file that shows it. Lessons start with the part of the project in brackets, so that a search finds them.
 
 ## Keep it small
 

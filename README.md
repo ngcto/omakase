@@ -2,6 +2,8 @@
 
 *Omakase* is what you say when you let the sushi chef choose. Say what you want; this skill picks how to do it.
 
+**The goal:** mid-tier models work better than they do alone, strong models do far more than you expect from them, and your budget lasts longer. Agents follow a workflow and build a codebase of high quality, from experience and knowledge, shaped by what you like. It is made for any agent, not for one tool.
+
 ```text
 /omakase the login page is slow
 ```
@@ -27,9 +29,17 @@ What it does with a task:
 
 ## Install
 
-Omakase is one folder, `skills/omakase`. Any tool that reads `SKILL.md` can use it: copy the folder to where the tool keeps its skills.
+Omakase is one folder of text files, `skills/omakase`, in the open [Agent Skills](https://agentskills.io) format. It needs no program and no certain tool.
 
-In Claude Code:
+For Codex, Cursor, Gemini CLI, OpenCode, Claude Code and many others:
+
+```sh
+npx skills add ngcto/omakase -g
+```
+
+Or copy `skills/omakase` to `~/.agents/skills/omakase`, or to the skill folder of your tool. An agent without skills can use it too: tell it to read `SKILL.md` first.
+
+As a plugin in Claude Code:
 
 ```text
 /plugin marketplace add ngcto/omakase
@@ -59,6 +69,10 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 - `.omakase/` in a project: what must never break, how to check a change, what already failed, playbooks learned from good projects, and short indexes of library docs. Commit it, so everybody has it.
 
 All of it is short text files. Change or delete any line. Omakase tells you when it adds one.
+
+## Why it looks like this
+
+[What studies found, and what we changed because of it](docs/research.md).
 
 ## Thanks
 

@@ -2,7 +2,7 @@
 
 For something new, or a changed behaviour.
 
-1. Look for what exists. How does this project already do something similar? Copy that way. If nothing does the job yet: `../libraries.md`.
+1. Look for what exists. How does this project already do something similar? Copy that way. If nothing does the job yet: `libraries.md`.
 2. Name the data first: what is stored or passed around, and who may change it.
 3. If two designs are really different, try the unclear part of each in 20 lines and throw both away. Do not argue about it.
 4. Remove what is in the way before you add.

@@ -58,10 +58,19 @@ For each job, not once for the whole task:
 
 The reviewer is another model than the writer, if possible. If nothing is known, start with the cheapest model that can use tools.
 
+## Make it last
+
+- **Fewer steps** save the most, because every step sends the whole chat again. Look up several things in one call, and run checks together.
+- **Medium effort** is enough for most work. High effort is for design and for a step that failed.
+- Do not shorten tool output or old messages to save money: it often leads to more steps, and the cheap reuse of what was already sent is lost. Switching the model inside a chat loses it too; give a new worker a brief instead.
+- A small job costs more when it is handed out. Do it yourself.
+- Telling a model to be economical does not help. Give it a smaller job.
+
 ## When it does not work
 
 | What happens | Do |
 | --- | --- |
 | Used up or not available | Take the next one, say so in one line, and note the date if the message gives one: `used up until 2027-01-03` |
 | The same, but the person named that model for this task | Tell them which one you would use instead, before you go on |
+| Nothing is left | Write down the goal, what is done and checked, and the next step, where the next chat finds it. Say when it can go on |
 | Failed twice at the same job | Give the job to a stronger one. If the person chose the model, tell them and suggest one |

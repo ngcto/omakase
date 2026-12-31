@@ -5,8 +5,9 @@
 | Job | Who |
 | --- | --- |
 | Goal, unclear points, plan, final check | you, the lead |
-| Looking around, writing code and tests, running checks | one worker, the same one for the whole task |
-| Review | a fresh agent that did not see how it was made, on another model if there is one |
+| Looking around, collecting facts | cheap models are good at this, also several side by side, each with its own question |
+| Writing code and tests, running checks | **one** worker for the whole change. Several writers on connected code make a result that does not fit together |
+| Review | a fresh agent that did not see how it was made. Once, with proof for each problem. Not a much weaker model than the one that wrote it |
 
 Which model gets which job: `choose-models.md`.
 
@@ -25,8 +26,10 @@ Done means:
 - <the project's checks>
 Stop and tell me when:
 - a rule would have to change, or this turns out bigger than described
+- a test contradicts the goal, or something outside your reach blocks you
 - the same check fails after two different fixes
-Report: result, proof, choices you made. At most 15 lines.
+Stopping with a good reason counts as done.
+Report: result, what you ran and saw, where you did something else than asked and why. At most 15 lines.
 ```
 
 Constraints in your head do not count: a limit that is not in the brief gets forgotten.
