@@ -77,6 +77,17 @@ We also read the READMEs of ten well-known tools. The useful ones say in the fir
 | [Tool descriptions](https://arxiv.org/abs/2602.14878), 856 tools | 56% do not say clearly what the tool is for. Filling in everything: 5.9 points more solved, but 67% more steps, and worse in 17% of cases. Short versions often did as well | Two to five sentences |
 | [Anthropic on context](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Start with the least that works, and add for failures you saw | "Check" in `guides/write-for-agents.md` |
 
+## Our own small test of the writing guides
+
+2026-12-31, DeepSeek v4.1 Flash at low effort, three answers with and three without each guide, mixed and judged by one strong model. It guessed every time which texts had a guide, so it was not truly blind.
+
+| Guide | Result | Changed |
+| --- | --- | --- |
+| For agents | Better: 8.7 against 6.3 of 10, and about half as long (385 against 719 words). Of 12 tool errors, 11 named a right next step, against 8 | An error that no call can solve now says "stop and tell the user"; one answer had sent the agent to a tool that fails too |
+| For people | No difference: 7.3 against 7.3. The model already wrote good buttons and errors when it had the facts. Our example "Cancel" even made one dialog worse, about cancelling bookings | The table of interface texts became five lines, and the example is fixed |
+
+READMEs, longer pages and texts without given facts are not tested yet.
+
 ## Memory
 
 | Study | Found | In Omakase |

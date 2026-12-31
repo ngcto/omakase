@@ -34,7 +34,7 @@ Capitals, "MUST" and "very important" have no proven use. If a rule is not follo
 | Project rules | What must hold, and the commands that check it |
 | Skill | In the description: what it is for and when to use it, in the first words, since the end may get cut off. Inside: steps, and names of files to read only when needed |
 | Tool description | What it does, when to use it and when another tool, the form of each input, what comes back. Two to five sentences |
-| Tool error | What was wrong, and the next call **this agent can make itself**: "Login expired. Call `login`, then `list_orders` again." Not "run `shop auth` in a terminal", when it has no terminal; not only "wait and retry" |
+| Tool error | What was wrong, and the next call **this agent can make itself**: "Login expired. Call `login`, then `list_orders` again." Not "run `shop auth` in a terminal", when it has no terminal; not only "wait and retry". If no call can help, say so: "Stop and tell the user." |
 
 If a person sees the same error, give both: a sentence for the person, a field with the next call for the agent.
 

@@ -18,18 +18,11 @@ For all text that a person reads: buttons, errors, product pages, reports. A REA
 
 ## Interface
 
-| Text | Write | Not |
-| --- | --- | --- |
-| Button | What happens, as a verb: "Delete key" | "OK", "Yes", "Submit" |
-| Error | What happened and how to go on, next to where it happened: "This key has expired. Create a new one." | "Oops!", "Invalid input", a bare code, blame, "sorry" |
-| Error in a field | What to enter: "Use at least 8 characters" | "Password too short" |
-| Asking before a danger | What exactly, and what follows: "Delete 3 keys? Apps that use them stop working." Buttons: "Delete 3 keys", "Cancel" | "Are you sure?" |
-| Empty screen | Why it is empty, and the first step: "No requests yet. Send one with your key." An empty search says so and offers to clear the filter | A blank space, a joke |
-| Field | A label that stays. An example goes under it | A label only inside the field |
-| Link | Where it leads: "See pricing" | "Click here", "Learn more" |
-| Setting | What changes for the person when it is on | How it works inside |
-| Waiting, done | What is going on, and what is done: "Saved" | "Success!", "Please wait" |
-
+- **Error:** what happened and how to go on, next to where it happened: "This key has expired. Create a new one." In a field, only what to enter: "Use at least 8 characters".
+- **Asking before a danger:** the exact thing, how many, and what follows: "Delete 3 keys? Apps that use them stop working." Both buttons say what happens: "Delete 3 keys" and "Keep them". "Cancel" is unclear when something is being cancelled.
+- **Empty screen:** why it is empty and the first step. A search without results offers to clear the filter.
+- **Setting:** what changes for the person when it is on, not how it works inside.
+- **Field:** a label that stays; the example goes under it, not inside.
 - First ask if the text can go: a better default or a clearer screen needs no explanation.
 - Tell the truth about what follows. No guilt ("No, I like paying more"), no false hurry.
 - Whole sentences in the code, with real plural forms, not pieces glued together. Other languages have another order and need about a third more room.
