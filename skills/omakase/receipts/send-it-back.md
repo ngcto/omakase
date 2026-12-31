@@ -1,4 +1,4 @@
-# Review a pull request
+# Send it back: review a pull request
 
 For when no review bot does it: there is none, it is used up, or it stays silent on the newest commit.
 

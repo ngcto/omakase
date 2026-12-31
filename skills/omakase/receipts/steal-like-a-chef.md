@@ -1,4 +1,4 @@
-# Learn from good projects
+# Steal like a chef: learn from good projects
 
 Well-known projects have already solved most problems. Look at them before you invent a way, and keep what fits as a playbook of this project.
 

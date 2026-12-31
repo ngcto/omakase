@@ -53,17 +53,17 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | File | What it does |
 | --- | --- |
 | [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
-| [team.md](skills/omakase/guides/team.md) | Who does what, which model, how to hand out work, several tries at once |
-| [clear-goal.md](skills/omakase/guides/clear-goal.md) | When to ask first, and how |
-| [prove-it.md](skills/omakase/guides/prove-it.md) | Ways to check any work, live or with a stand-in |
-| [learn-from-others.md](skills/omakase/guides/learn-from-others.md) | Turn what good projects do into playbooks for yours |
-| [libraries.md](skills/omakase/guides/libraries.md) | Choose libraries, read and index their docs |
-| [memory.md](skills/omakase/guides/memory.md) | What it learns, where, and what never |
-| [review-pull-request.md](skills/omakase/guides/review-pull-request.md) | A second pair of eyes when no review bot is there |
-| [write-for-people.md](skills/omakase/guides/write-for-people.md) | Buttons, errors, product pages, reports |
-| [write-docs.md](skills/omakase/guides/write-docs.md) | READMEs and docs |
-| [write-for-agents.md](skills/omakase/guides/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
-| [playbooks/](skills/omakase/playbooks) | For larger work: ship, big-job, set-up-a-project |
+| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, several tries at once |
+| [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and how |
+| [pics-or-it-didnt-happen.md](skills/omakase/receipts/pics-or-it-didnt-happen.md) | Ways to check any work, live or with a stand-in |
+| [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into playbooks for yours |
+| [dont-grow-the-rice.md](skills/omakase/receipts/dont-grow-the-rice.md) | Choose libraries, read and index their docs |
+| [the-usual.md](skills/omakase/receipts/the-usual.md) | What it learns, where, and what never |
+| [send-it-back.md](skills/omakase/receipts/send-it-back.md) | A second pair of eyes when no review bot is there |
+| [talk-human.md](skills/omakase/receipts/talk-human.md) | Buttons, errors, product pages, reports |
+| [the-menu.md](skills/omakase/receipts/the-menu.md) | READMEs and docs |
+| [talk-robot.md](skills/omakase/receipts/talk-robot.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
+| [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project) |
 
 ## What it remembers
 

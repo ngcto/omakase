@@ -1,4 +1,4 @@
-# Working with other models
+# Too many chefs: working with other models
 
 ## Who does what
 
@@ -40,7 +40,7 @@ Stopping with a good reason counts as done.
 Report: result, what you ran and saw, where you did something else than asked and why. At most 15 lines.
 ```
 
-Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `guides/write-for-agents.md`.
+Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `receipts/talk-robot.md`.
 
 ## When the work comes back
 

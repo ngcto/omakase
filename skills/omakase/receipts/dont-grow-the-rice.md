@@ -1,4 +1,4 @@
-# Use what exists
+# Don't grow the rice: use what exists
 
 ## Choose
 

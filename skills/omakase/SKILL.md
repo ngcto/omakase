@@ -30,7 +30,7 @@ Every step sends the whole chat to the model again. One extra step costs more th
 
    Notes are hints from another day: check one before you rely on it. Open more of `.omakase/` only if it is about this task.
 2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
-3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `guides/clear-goal.md` and ask first. Otherwise begin.
+3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `receipts/wait-what.md` and ask first. Otherwise begin.
 4. Say two lines:
 
    ```text
@@ -38,7 +38,7 @@ Every step sends the whole chat to the model again. One extra step costs more th
    Check: <the command, number or look that will show it works>
    ```
 
-   Best on the real thing, else on a copy, else with a stand-in. If you see no way to check it: `guides/prove-it.md`.
+   Best on the real thing, else on a copy, else with a stand-in. If you see no way to check it: `receipts/pics-or-it-didnt-happen.md`.
 
 When rules disagree: what the person says now, then the project, then their taste, then this skill.
 
@@ -49,12 +49,12 @@ When rules disagree: what the person says now, then the project, then their tast
 - **Build or change:** copy how the project does something similar. First the smallest version that works from start to end, then empty, very large, two at once, failing halfway. Try it as the person would.
 - **Faster or lighter:** measure one number with real-looking work, before and after, and count errors. Find the slow place with a profile. Not doing it, or doing it once, beats clever code. One comparison is enough for a big gain; a small one needs six rounds, old and new in turns. Undo what brings nothing.
 - **Less code:** first note what users, other programs and saved data see: that stays. Go through every file: code nobody calls, two ways for one job, options with one value, cases that cannot happen, wrappers. For each cut, who would notice? Compare old and new by program, also with 100 times more data.
-- **Review a change:** read the request and the diff first, the author's words last. Does it do what was asked? What breaks: old data, other callers, two at once, huge, missing or empty? Would the tests fail if it were wrong? Prove each problem by running it, change nothing, go through once. Say "ready" or "not ready", then the problems, worst first, with file, proof and fix. A pull request without a review bot: `guides/review-pull-request.md`.
-- **Merge or release:** `playbooks/ship.md`. **A rewrite, or more than about five changes:** `playbooks/big-job.md`. **Rules for a project:** `playbooks/set-up-a-project.md`.
+- **Review a change:** read the request and the diff first, the author's words last. Does it do what was asked? What breaks: old data, other callers, two at once, huge, missing or empty? Would the tests fail if it were wrong? Prove each problem by running it, change nothing, go through once. Say "ready" or "not ready", then the problems, worst first, with file, proof and fix. A pull request without a review bot: `receipts/send-it-back.md`.
+- **Merge or release:** `playbooks/order-up.md`. **A rewrite, or more than about five changes:** `playbooks/all-you-can-eat.md`. **Rules for a project:** `playbooks/mise-en-place.md`.
 
 ## 3. Lead
 
-You keep the goal, the plan and the final check. A small change you do yourself; handing it over costs more. For a bigger one, one worker writes: `guides/team.md`. Without other models, do it alone.
+You keep the goal, the plan and the final check. A small change you do yourself; handing it over costs more. For a bigger one, one worker writes: `receipts/too-many-chefs.md`. Without other models, do it alone.
 
 **The person decides who works,** in their message: which models, what for, how much, and whether you count as strong or weak. It holds for this chat; do not save it. If they named models, begin with one line: `Lead: me. Everything else: deepseek.`
 
@@ -63,13 +63,13 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 | When this happens | Do this |
 | --- | --- |
 | The same check failed twice | Stop fixing. Write down what all your tries assumed, and test that |
-| Still failing | Several independent tries: `guides/team.md` |
-| It touches login, money, saved data or security | A fresh agent reviews it once: `guides/team.md` |
-| New kind of work, no example in the code | `guides/learn-from-others.md` |
-| You need something the project does not have | `guides/libraries.md` |
-| You write a product page or many texts for people | `guides/write-for-people.md` |
-| A README or docs | `guides/write-docs.md` |
-| Rules, prompts or tools for agents | `guides/write-for-agents.md` |
+| Still failing | Several independent tries: `receipts/too-many-chefs.md` |
+| It touches login, money, saved data or security | A fresh agent reviews it once: `receipts/too-many-chefs.md` |
+| New kind of work, no example in the code | `receipts/steal-like-a-chef.md` |
+| You need something the project does not have | `receipts/dont-grow-the-rice.md` |
+| You write a product page or many texts for people | `receipts/talk-human.md` |
+| A README or docs | `receipts/the-menu.md` |
+| Rules, prompts or tools for agents | `receipts/talk-robot.md` |
 
 ## 4. Always
 
@@ -84,5 +84,5 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 
 1. In one step: the check, the project's checks, and the whole diff. Read it as a stranger.
 2. Go through the request wish by wish. Where did you choose something easier? Do what was asked, or tell the person. Correct guides that are now wrong.
-3. Did they state a rule for the future? Add it, in their words, to `.omakase/project.md` (this project) or `~/.omakase/taste.md` (everywhere). Did something fail that others will try again? `guides/memory.md`. Otherwise write no notes.
+3. Did they state a rule for the future? Add it, in their words, to `.omakase/project.md` (this project) or `~/.omakase/taste.md` (everywhere). Did something fail that others will try again? `receipts/the-usual.md`. Otherwise write no notes.
 4. Report what a person needs, at most 15 lines: result, what you ran and saw, what is open or not proven.

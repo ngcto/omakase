@@ -1,4 +1,4 @@
-# Make the goal clear
+# Wait, what? Make the goal clear
 
 For when the person has not confirmed the direction, and a wrong guess would give them something they did not expect.
 
