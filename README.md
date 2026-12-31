@@ -1,4 +1,9 @@
-# Omakase
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="Omakase" width="360">
+  </picture>
+</h1>
 
 *Omakase* is what you say when you let the sushi chef choose. Say what you want; this skill picks how to do it.
 
