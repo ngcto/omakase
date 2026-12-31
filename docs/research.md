@@ -92,6 +92,19 @@ We also read the READMEs of ten well-known tools. The useful ones say in the fir
 
 READMEs, longer pages and texts without given facts are not tested yet.
 
+## A team that works this way
+
+[Three pictures by Lauren Tan](https://x.com/poteto/status/2138126085673914706), who made pstack, 2026-12-30. Her own numbers, about her own project, not a study.
+
+| Seen | In Omakase |
+| --- | --- |
+| The person approves design and decisions. One side decides what to do and how it is checked, the other builds, reviews and merges | The lead writes the check, not the one who builds |
+| One role is the only writer to main: 5,386 commits in 7 days, 3 taken back | Only the lead merges |
+| "Claim an issue first" | Note who has which part before anyone starts |
+| Performance has its own role | Work on speed is a part of its own |
+| Checks went from 22:18 to 2:38 minutes. That is for repeated runs on unchanged code, the best case | Step 5 of `big-job.md`: fast checks first |
+| Six fixed roles, each with its own swarm of short-lived agents | Not taken over: it costs a lot, and in studies several writers made connected work worse |
+
 ## Memory
 
 | Study | Found | In Omakase |
