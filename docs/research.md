@@ -52,6 +52,20 @@ Read on 2026-12-31. Most are preprints, and each measured its own tasks and mode
 | [What "slop" is](https://arxiv.org/abs/2612.41139) | Not certain words, but text that does not fit its place | Read the texts around it first; only a short list of words |
 | [Ads by models](https://arxiv.org/abs/2512.03373), 800 people | Against us: ads written by a model were preferred, 59% to 41%. It asked for preference, not for trust or understanding | Models may write selling text; facts stay a must |
 
+## READMEs and docs
+
+| Source | Found | In Omakase |
+| --- | --- | --- |
+| [393 READMEs](https://arxiv.org/abs/1802.06997) | 97% say what the project is, only 26% say why one would use it. Its status is often missing too | Parts 3 and 6 of the order |
+| [READMEs written by a model](https://cbsoft.sbc.org.br/2026/data/papers/workshops/Literature-Grounded%20Generation%20of%20README%20Files%20with%20Large%20Language%20Models%20A%20Dual%20Human%E2%80%93LLM%20Evaluation.pdf), 12 projects | Without seeing the code, 99% right for famous projects and 28% for little-known ones. The form was nearly always complete, so it looked fine | "Never write from memory" |
+| [People paid to follow a README](https://shkspr.mobi/blog/2026/10/i-paid-people-to-try-and-follow-my-readme/), one project | The demo link was wrong, what the program does was never said, jokes confused, and the part the author found most interesting helped nobody | The test for each line, and trying it with someone new |
+| [Watching 11 developers use API docs](https://sigdoc.acm.org/cdq/how-developers-use-api-documentation-an-observation-study/) | Some skip the text and go straight to the code, and everybody starts from a copied example. Placeholders in examples caused trouble | "Readers jump to the code" |
+| [878 documentation problems](https://www.inf.usi.ch/lanza/PUBS/P/Agha2019a.pdf) | 39% of the problems with content were outdated text | Docs change together with the code |
+| [READMEs and stars](https://petertsehsun.github.io/papers/jss_2023_readme.pdf), 5,000 projects | Popular projects have more lists and more frequent updates. This does not show that one causes the other | Nothing: we do not add lists for stars |
+| [Diátaxis](https://diataxis.fr/start-here/) | Learning, doing, looking up and understanding need different pages | "One page, one need" |
+
+We also read the READMEs of ten well-known tools. The useful ones say in the first sentence what the thing is ([uv](https://github.com/astral-sh/uv), [ripgrep](https://github.com/BurntSushi/ripgrep)), show it early ([bat](https://github.com/sharkdp/bat)), and ripgrep even has a part "Why shouldn't I use ripgrep?".
+
 ## Text for agents
 
 | Study | Found | In Omakase |

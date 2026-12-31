@@ -1,6 +1,6 @@
 # Write for people
 
-For all text that a person reads: buttons, errors, product pages, docs, reports. For text that an agent reads: `write-for-agents.md`.
+For all text that a person reads: buttons, errors, product pages, reports. A README or docs: also `write-docs.md`. For text that an agent reads: `write-for-agents.md`.
 
 ## Before you write
 
@@ -42,12 +42,11 @@ For all text that a person reads: buttons, errors, product pages, docs, reports.
 4. **Swap test:** put a competitor's name in the sentence. If it is still true, it says nothing. Write what is only true here.
 5. The first idea is what every model would write. For a headline, write five that really differ, and show the best two or three with a recommendation.
 
-## Reports, pull requests, docs
+## Reports, pull requests
 
 - Result first: what is different now, for whom. Each point once. Leave out your steps, checks that passed one by one, and praise.
 - Say what you do not know and did not test.
 - Limits: a report 15 lines; a pull request 40 (why, what changed, what a reviewer may not like, how it was checked); a comment in code one sentence that says why.
-- Docs: one page answers one question. Commands that you ran, in the order the reader needs them.
 
 ## Check
 

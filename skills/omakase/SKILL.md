@@ -60,7 +60,8 @@ You count as strong when nobody said otherwise. If you count as weak: smaller st
 | It touches login, money, saved data, security or deleting | A fresh agent reviews it once: `team.md` |
 | A kind of work that is new here, without an example in the code | `learn-from-others.md` |
 | You need something the project does not have yet | `libraries.md` before you write it or add it |
-| People will read it: buttons, errors, pages, docs | `write-for-people.md` |
+| People will read it: buttons, errors, product pages | `write-for-people.md` |
+| It is a README or a page of docs | `write-docs.md` |
 | An agent will read it: rules, prompts, tool descriptions and errors | `write-for-agents.md` |
 
 ## 4. Always

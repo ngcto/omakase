@@ -60,7 +60,8 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 | [libraries.md](skills/omakase/libraries.md) | Choose libraries, read and index their docs |
 | [choose-models.md](skills/omakase/choose-models.md) | Your models, their budget, and which one gets which job |
 | [memory.md](skills/omakase/memory.md) | What it learns, where, and what never |
-| [write-for-people.md](skills/omakase/write-for-people.md) | Buttons, errors, product pages, docs, reports |
+| [write-for-people.md](skills/omakase/write-for-people.md) | Buttons, errors, product pages, reports |
+| [write-docs.md](skills/omakase/write-docs.md) | READMEs and docs |
 | [write-for-agents.md](skills/omakase/write-for-agents.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
 | [playbooks/](skills/omakase/playbooks) | investigate, build, fix, make-it-faster, simplify, review, ship, big-job, set-up-a-project |
 
