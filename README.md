@@ -85,7 +85,7 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 /latte-art a logo for my recipe app
 ```
 
-It collects ideas, drafts several logos and recommends one. You review them on a canvas and pick: in Doop or Figma, or on the [page it brings along](skills/latte-art/canvas.html). Then it redraws your pick with exact geometry. Let your strongest model do the drawing: the skill helps a small one a lot, but does not give it the same eye.
+It collects ideas, drafts several logos and recommends one. You review them on a canvas and pick: in Doop or Figma, or on the [page it brings along](skills/latte-art/canvas.html). Then it redraws your pick with exact geometry. Use a strong model for it: small ones draw icons, not logos.
 
 The plugins bring it along. To get only this one: `npx skills add ngcto/omakase --skill latte-art -g`.
 
