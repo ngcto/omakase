@@ -1,0 +1,14 @@
+# Set up a project
+
+For a project that Omakase works in for the first time, or when the person asks.
+
+1. Find the commands that check a change (in CI files, package files, the README) and run each one. Write down only the ones that work.
+2. Look for what must never break: public interfaces, saved data, limits, money, accounts. Ask the person about the ones you cannot see. At most three questions.
+3. Look at the last 20 merged changes and their comments. Which corrections came more than once?
+4. Write `.omakase/project.md` with only three parts: "Must never break", "Checks", "Taste here". Leave out what a search finds in seconds, and any overview of the folders: it costs reading time and rarely helps.
+5. If tests or builds can fill up the computer, note a command that limits them.
+6. Offer, do not just do: one line in `AGENTS.md`, a missing check in CI.
+
+**Proof:** a fresh agent gets one small real task and only these files. Fix what it stumbles over.
+**Stop when** the file has what the next task needs. It grows by itself later.
+**Report:** what was written, and the questions that are still open.
