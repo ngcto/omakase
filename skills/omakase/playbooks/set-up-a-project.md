@@ -7,7 +7,8 @@ For a project that Omakase works in for the first time, or when the person asks.
 3. Look at the last 20 merged changes and their comments. Which corrections came more than once?
 4. Write `.omakase/project.md` with only three parts: "Must never break", "Checks", "Taste here". Leave out what a search finds in seconds, and any overview of the folders: it costs reading time and rarely helps.
 5. If tests or builds can fill up the computer, note a command that limits them.
-6. Offer, do not just do: one line in `AGENTS.md`, a missing check in CI.
+6. See how two or three well-known projects of this kind do the work that comes next (`../learn-from-others.md`), and index the docs of the main framework (`../libraries.md`). Only what is needed soon.
+7. Offer, do not just do: one line in `AGENTS.md`, a missing check in CI.
 
 **Proof:** a fresh agent gets one small real task and only these files. Fix what it stumbles over.
 **Stop when** the file has what the next task needs. It grows by itself later.

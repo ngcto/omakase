@@ -15,7 +15,8 @@ Which model gets which job: `choose-models.md`.
 Hand over early, before you have read half the project yourself. Say what must be true, not every line to type.
 
 ```text
-Goal: <one sentence, and why the person wants it>
+Goal: <what the person confirmed, and why they want it>
+Read first: <the fitting file in .omakase/playbooks or .omakase/docs>
 Where: <files or package>. Do not change anything outside it.
 Must stay true:
 - <behaviour, limits, "must not get slower with longer input">

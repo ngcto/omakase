@@ -11,10 +11,11 @@ If another agent sent you a brief, you are a worker: do the brief, nothing more,
 
 ## 1. Start
 
-1. Read what is already known: `~/.omakase/taste.md` and `~/.omakase/models.md`, then `.omakase/project.md` in the project, then `AGENTS.md`. Search `.omakase/lessons.md` for the part you will touch. Missing files are fine.
-2. Say the goal in one sentence, and the smallest change that reaches it.
-3. Write down **how we will know it works**, before any work: a command, a number or something to look at. This is the most useful minute of the task.
+1. Read what is already known: `~/.omakase/taste.md` and `~/.omakase/models.md`, then `.omakase/project.md` in the project, then `AGENTS.md`. Search `.omakase/lessons.md` for the part you will touch, and look for a fitting file in `.omakase/playbooks/` and `.omakase/docs/`. Missing files are fine.
+2. Say the goal in one sentence, and the smallest change that reaches it. **Is the direction not confirmed, and could the person expect something else?** Read `clear-goal.md` and ask before you build.
+3. Write down **how we will know it works**, before any work: a command, a number or something to look at. There is always a way, live or with a stand-in: `prove-it.md`.
 4. Pick **one** playbook below and read only that one.
+5. If this kind of work is new here and has no example in the project, see how well-known projects do it: `learn-from-others.md`.
 
 When rules disagree: what the person says now, then the project, then their general taste, then this skill.
 
@@ -67,8 +68,8 @@ These safety nets depend on facts, not on how good you think you are:
 1. **Do what was asked, nothing more.** Name other problems in the report.
 2. **Write down what must stay the same** before you change anything.
 3. **Fix the cause.** No retry, sleep or extra check that only hides a bug.
-4. **Less code wins**, as long as it is easy to read.
-5. **Prove it on the real thing.** Run it, look at it, count it. Passing tests are a start.
+4. **Less code wins**, as long as it is easy to read. Use what exists before you write your own, and never a small unknown library: `libraries.md`.
+5. **Prove it**, on the real thing if possible. Run it, look at it, count it. Never report work that nobody checked.
 6. **A number needs a before:** same machine, same work, in turns, several times, errors counted.
 7. **Never weaken a test or a limit** to get a pass.
 8. **A report is a claim.** Check it with a command, not by asking again.

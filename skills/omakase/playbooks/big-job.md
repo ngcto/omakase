@@ -2,7 +2,7 @@
 
 For a rewrite, a migration, or more than about five changes.
 
-1. Write one page together with the person: the goal in their words, numbers for "done", **what must hold** all the time, and what is out of scope.
+1. Make the goal clear with `../clear-goal.md`. Write it on one page: the goal in the person's words, numbers for "done", **what must hold** all the time, and what is out of scope.
 2. Collect the evidence first: how it works now, measured. This is the "before" for every later claim.
 3. Cut it into parts that each can be merged and checked alone. Order: remove, then the base others need, then the rest. Two parts that touch the same files go one after the other.
 4. Write a short plan for each part: where, what must hold, done means, stop when. Another agent must be able to do it without this chat.
