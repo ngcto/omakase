@@ -23,7 +23,7 @@ It must be a project of this person or their team. For somebody else's, use `rec
 | Backlog, `open`, and "Seen once" | No |
 | Names of customers, addresses, anything private | No, above all when this project is public or has other readers |
 
-Leave out what is already here. If a line contradicts one that is here, do not choose: ask.
+If notes are turned off here (`receipts/the-usual.md`), ask first whether to turn them on again. Leave out what is already here. If a line contradicts one that is here, do not choose: ask.
 
 ## 3. Recommend, then wait for a yes
 

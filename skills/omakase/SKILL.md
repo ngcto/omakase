@@ -1,7 +1,7 @@
 ---
 name: omakase
 license: MIT
-description: Use for any software task, to build a feature, fix a bug, make code faster, simplify or refactor, investigate a question, review a change, merge or release, plan a big job, set up a project, or bring notes and taste over from another project. Makes the goal clear, leads other models, proves the result, and learns the project and the person's taste.
+description: Use for any software task, to build a feature, fix a bug, make code faster, simplify or refactor, investigate a question, review a change, merge or release, plan a big job, set up a project, or bring notes and taste over from another project. Makes the goal clear, leads other models, proves the result, and learns the person's taste.
 ---
 
 # Omakase
@@ -22,7 +22,7 @@ Every step sends the whole chat again: one extra step costs more than many extra
 
 ## 1. Start
 
-1. Look around in one step: the project's rules (`AGENTS.md`), your notes and the person's taste (`OMAKASE.md`), what lies in `.omakase/`, what has changed lately, and which files there are. If `.omakase/skills/` has a skill for this kind of work, use it. Search `.omakase/backlog.csv` for the part you will touch. Notes are hints from another day: check one before you rely on it.
+1. Look around in one step: the project's rules (`AGENTS.md`), your notes and the person's taste (`OMAKASE.md`), what lies in `.omakase/`, recent changes, and which files there are. Use a fitting skill in `.omakase/skills/`. Search `.omakase/backlog.csv` for the part you will touch. Notes may be old: check one before you rely on it.
 2. Read the code it touches, and its tests, in one step. Is it already as the person wants? Say so and change nothing.
 3. **Could the person expect something else than you do, and would a wrong guess hurt?** Read `receipts/wait-what.md` and ask first. Otherwise begin.
 4. Say two lines:
@@ -60,8 +60,8 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 | Still failing | Several independent tries: `receipts/too-many-chefs.md` |
 | It touches login, money, saved data or security | A fresh agent reviews it once: `receipts/too-many-chefs.md` |
 | New kind of work, no example in the code, no skill for it | `receipts/steal-like-a-chef.md` |
-| You need something the project does not have | `receipts/dont-grow-the-rice.md` |
-| You write a product page or many texts for people | `receipts/talk-human.md` |
+| The project lacks something you need | `receipts/dont-grow-the-rice.md` |
+| A product page, or many texts for people | `receipts/talk-human.md` |
 | A README or docs | `receipts/the-menu.md` |
 | Rules, prompts or tools for agents | `receipts/talk-robot.md` |
 
@@ -78,5 +78,5 @@ You count as strong when nobody said otherwise. If you count as weak: smaller ch
 
 1. In one step: the check, the project's checks, and the whole diff. Read it as a stranger. Stop what you or your workers started, and delete your temporary files.
 2. Go through the request wish by wish. Where did you choose something easier? Do what was asked, or tell the person. Correct docs that are now wrong.
-3. **Keep the context true and clean:** `OMAKASE.md` and `.omakase/`. Only you, the lead, change them. First fix or delete what is now wrong or turned out useless. Then add only a rule they stated for the future, in their words, in `OMAKASE.md` under `## Project` (what must hold, how to check) or `## Taste` (how they like things), with one line in `AGENTS.md` that points to it, and one row in `.omakase/backlog.csv` for a problem outside this task or a try that did not help. Forms: `receipts/the-usual.md`.
+3. **Keep the context true and clean:** `OMAKASE.md` and `.omakase/`. Only you, the lead, change them, and not if `AGENTS.md` says that Omakase writes no notes. First fix or delete what is now wrong or turned out useless. Then add only a rule they stated for the future, in their words, in `OMAKASE.md` under `## Project` (what must hold, how to check) or `## Taste` (how they like things), with one line in `AGENTS.md` that points to it, and one row in `.omakase/backlog.csv` for a problem outside this task or a try that did not help. Forms, and turning notes off: `receipts/the-usual.md`.
 4. Report what a person needs, at most 15 lines: result, what you ran and saw, what is open or not proven.

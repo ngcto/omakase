@@ -76,6 +76,19 @@ A line in `AGENTS.md` is wrong: tell the person, with the new wording. Do not ch
 - At the limit, delete before you add. First go lines that a test now covers, then lines about code that is gone, then lines that changed nothing in recent tasks.
 - "Seen once" holds at most 5 lines. The oldest goes first.
 
+## Turn it off, and on again
+
+"Stop keeping notes", "no context here", or the like:
+
+1. Add this line to `AGENTS.md` right away: "Omakase writes no notes in this project." It holds for every later chat.
+2. Show what is there already: `OMAKASE.md` and each part of `.omakase/`, with one line on what would be lost. Ask: "Delete it too?"
+   - **Yes:** delete them, and the line in `AGENTS.md` that points to `OMAKASE.md`. Skills that were promoted stay.
+   - **No, or no answer:** everything stays, also the line that points to it. Agents still read it, but nobody updates it. Say that it will get old.
+
+While it is off, write, fix and delete no note, also when a task made one wrong: name that in the report. Everything else works as usual. Something the person wants to keep for good, such as a rule they state, you offer to put into their own part of `AGENTS.md`.
+
+"Keep notes again": delete the line, and check the old notes before you rely on them.
+
 ## Tell the person
 
 End the report with `Learned: <the line>` for each new or changed line, and `Forgot: <the line>` for each deleted one. They can say no; then undo it. If they ask "what do you know about me?", show `## Taste`.

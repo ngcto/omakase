@@ -76,6 +76,8 @@ Everything lies in your project. Commit it, so everybody has it.
 
 All of it is short text files. Only the lead agent changes them. It fixes or deletes lines that are no longer true at the end of each task, and tells you. Change or delete any line yourself, too.
 
+No notes wanted? Say "stop keeping notes here". It writes that down in `AGENTS.md` and asks if the old notes should go. If you keep them, agents still read them, but nobody updates them.
+
 Starting something new? Take your taste with you:
 
 ```text
