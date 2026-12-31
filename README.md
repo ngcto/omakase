@@ -37,22 +37,23 @@ Paste this into your agent:
 Set up the omakase skill from https://github.com/ngcto/omakase. Ask me first: for which agents (default: only you), and for this project or all projects?
 ```
 
-Or do it yourself. For Codex, Cursor, Gemini CLI, OpenCode, Claude Code and many others:
+Or do it yourself, for all your projects:
 
-```sh
-npx skills add ngcto/omakase -g
-```
+| Tool | Install |
+| --- | --- |
+| Claude Code | `claude plugin marketplace add ngcto/omakase`<br>`claude plugin install omakase@omakase` |
+| Codex | `codex plugin marketplace add ngcto/omakase`<br>`codex plugin add omakase@omakase` |
+| Copilot CLI | `copilot plugin marketplace add ngcto/omakase`<br>`copilot plugin install omakase@omakase` |
+| Cursor | In **Customize**, choose **From GitHub Repository** and paste `https://github.com/ngcto/omakase` |
+| Droid | `droid plugin marketplace add https://github.com/ngcto/omakase`<br>`droid plugin install omakase@omakase --scope user` |
+| Gemini CLI | `gemini extensions install https://github.com/ngcto/omakase` |
+| Kimi Code | In the chat: `/plugins install https://github.com/ngcto/omakase` |
+| omp | `omp plugin marketplace add ngcto/omakase`<br>`omp plugin install omakase@omakase` |
+| Pi | `pi install git:github.com/ngcto/omakase` |
+| Qwen Code | `qwen extensions install ngcto/omakase:omakase` |
+| OpenCode and others | `npx skills add ngcto/omakase -g` |
 
-Or copy `skills/omakase` to `~/.agents/skills/omakase`, or to the skill folder of your tool. An agent without skills can use it too: tell it to read `SKILL.md` first.
-
-As a plugin in Claude Code:
-
-```text
-/plugin marketplace add ngcto/omakase
-/plugin install omakase@omakase
-```
-
-Claude Code puts the plugin's name in front: `/omakase:omakase`.
+The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:omakase` in omp and Pi. An agent without skills can use it too: tell it to read `skills/omakase/SKILL.md` first.
 
 ## What is inside
 

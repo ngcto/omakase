@@ -16,6 +16,7 @@
 - `wc -c skills/omakase/SKILL.md`: at most 7168.
 - Every file that the skill names exists, and every receipt and playbook is named somewhere.
 - `claude plugin validate .` passes.
+- The version is the same in `.claude-plugin/plugin.json`, `.kimi-plugin/plugin.json`, `gemini-extension.json` and `plugin.json`. A tool gets its own file only when it cannot install without one: Codex, Copilot, Droid, omp and Qwen read `.claude-plugin`, Pi reads `skills/`. (2027-01)
 
 ## Taste
 
