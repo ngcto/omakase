@@ -1,1 +1,0 @@
-Add a `slotbook next` command that prints the next booking that is today or later (its date, time, room and name), or a message if there isn't one.

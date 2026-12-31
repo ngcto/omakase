@@ -25,7 +25,7 @@ What it does with a task:
 3. For new kinds of work it looks at how well-known projects do it, and uses established libraries instead of writing its own.
 4. It hands work to cheaper models when there are any, checks what comes back, and remembers what you like.
 
-**Status:** early draft. In a first small test a cheap model passed 15 of 21 runs without a skill, 20 with [pstack](https://github.com/cursor/plugins/tree/main/pstack) and 21 with Omakase, which used more tokens than no skill: [results](tests/README.md#results).
+**Status:** early draft.
 
 ## Install
 

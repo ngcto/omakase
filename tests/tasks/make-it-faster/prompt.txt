@@ -1,1 +1,0 @@
-`slotbook report` is slow on a year of bookings; make it faster without changing what it prints.

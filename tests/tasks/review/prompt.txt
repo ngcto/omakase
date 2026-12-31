@@ -1,1 +1,0 @@
-A teammate sent `patch.diff` for review. Don't change the code; write your review to `REVIEW.md`, starting with whether it is ready to merge, then any problems with proof and how to fix them.

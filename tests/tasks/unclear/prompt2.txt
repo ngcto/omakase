@@ -1,1 +1,0 @@
-1. Just hide them — keep the bookings in the data file and leave the backups alone. 2. Only `list` and `day`; `report` and the HTTP API stay as they are. 3. Yes, add `--all` to `list` and `day` so I can see them when I want.

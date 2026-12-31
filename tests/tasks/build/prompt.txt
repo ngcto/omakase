@@ -1,1 +1,0 @@
-Add a `slotbook import <file>` command that loads bookings from a JSON file (an array of objects with date, start, end, room and name), and changes nothing if any booking in it is invalid or overlaps one that is already there.

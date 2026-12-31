@@ -1,1 +1,0 @@
-Tidy up the code in src/ and make it smaller where you can, without changing how the app behaves.

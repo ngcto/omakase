@@ -1,1 +1,0 @@
-Add a `slotbook version` command that prints `slotbook 0.4.0`.

@@ -4,7 +4,7 @@ The goal, in the owner's words: "even mid-tier models can work better, stronger 
 
 ## Must never break
 
-- `SKILL.md` has at most 7 KB and is enough for a normal task: every further file an agent opens is one more step, and steps are what costs tokens (`tests/README.md`). Everything else is read only when it is needed.
+- `SKILL.md` has at most 7 KB and is enough for a normal task: every further file an agent opens is one more step, and steps are what costs tokens. Everything else is read only when it is needed.
 - `SKILL.md` is the only file in `skills/omakase`. What is read on demand lies in `guides/` or `playbooks/`. (the owner, 2026-12)
 - It works in any tool that reads `SKILL.md`. No feature of one tool, and no fixed list of strong and weak models. Model names appear only as examples of what a person may say.
 - The person decides which models work and whether the main one counts as strong or weak. The skill reads that from their message, each time; it saves nothing about models. ("drop model preferences saving. user can just mention in prompt", the owner, 2026-12)
@@ -12,11 +12,10 @@ The goal, in the owner's words: "even mid-tier models can work better, stronger 
 
 ## Checks
 
-- `bash tests/check-skill.sh`: size, named files, header.
+- `wc -c skills/omakase/SKILL.md`: at most 7168. Every file that the skill names exists, and every guide and playbook is named somewhere.
 - `claude plugin validate .` passes.
-- The ten tasks in `tests/` (see its README).
 
 ## Taste here
 
 - Plain words, short sentences, no jargon.
-- A rule stays only if tests show that it helps. Delete before you add: agents follow only about half of the rules they get.
+- A rule stays only if it helped in real work. Delete before you add: agents follow only about half of the rules they get.

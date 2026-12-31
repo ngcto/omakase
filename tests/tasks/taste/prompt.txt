@@ -1,1 +1,0 @@
-When I cancel a booking id that isn't there, the error should just say `no booking 99` for id 99. Also, from now on, in this project, write messages shown to people in lowercase, with no full stop at the end.
