@@ -47,3 +47,17 @@ node tasks/fix/check.mjs /tmp/fix-run /tmp/fix-report.json
 - **What this does not show:** that Omakase is better than pstack (one run apart), or that it helps with ordinary fixes and features; those four tasks are too easy to tell.
 - **Memory:** without a skill the agent wrote the wish into AGENTS.md, and the next agent followed it as well. The own memory file has not shown an advantage yet.
 - The check for `refuse` first failed one run of pstack and one of Omakase, because they asked with "tell me" and without a question mark. Both had asked and touched nothing, so they count as passed and the check accepts "tell me" now.
+
+### Reviewing a pull request
+
+2026-12-31, DeepSeek V4.1 Flash, high effort, one run each on six real pull requests of [Maki](https://github.com/ngcto/maki). A review bot had found bugs in them; six of those bugs were in the versions the agents saw.
+
+| | Short review list | `guides/review-pull-request.md` | [thermos](https://github.com/cursor/plugins/tree/main/thermos) |
+| --- | --- | --- | --- |
+| Known bugs found | 5 of 6 | 6 of 6 | 6 of 6 |
+| Other changes in behaviour, all shown by running them | 9 | 7 | 5 |
+| Tokens per review, middle value | 4.2 million | 3.1 million | 4.4 million |
+
+- So an agent can stand in when no bot is there. The guide stays: nothing missed, and the fewest tokens. One run each is little proof for the difference to the other two.
+- Several of the "other changes" were made on purpose, but only the full description said so, and the agents had seen its first paragraph. So give the reviewer the whole description, marked as claims.
+- thermos could not start its helper agents here and did both reviews itself.
