@@ -1,0 +1,1 @@
+When I point slotbook at a new, empty data folder, `slotbook list` crashes with a JSON parse error instead of just showing that there are no bookings.

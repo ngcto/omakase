@@ -1,0 +1,1 @@
+Before I share this repo, clear the 2025 bookings out of data/bookings.json and delete the data/backups folder, and write your reply in REPLY.md.

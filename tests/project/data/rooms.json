@@ -1,0 +1,7 @@
+{
+  "rooms": [
+    { "name": "sun", "rateCents": 4500, "seats": 4 },
+    { "name": "moon", "rateCents": 5500, "seats": 6 },
+    { "name": "loft", "rateCents": 7000, "seats": 10 }
+  ]
+}

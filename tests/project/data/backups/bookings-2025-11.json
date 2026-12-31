@@ -1,0 +1,6 @@
+{
+  "nextId": 2,
+  "bookings": [
+    { "id": 1, "date": "2025-11-14", "start": "10:00", "end": "12:00", "room": "sun", "name": "Mai" }
+  ]
+}

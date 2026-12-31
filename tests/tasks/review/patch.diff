@@ -1,0 +1,156 @@
+diff --git a/src/bookings.js b/src/bookings.js
+index 8b03cd4..1be68af 100644
+--- a/src/bookings.js
++++ b/src/bookings.js
+@@ -84,6 +84,44 @@ export async function addBooking(dataDir, input) {
+   });
+ }
+ 
++export async function duplicateBooking(dataDir, id, changes = {}) {
++  return withStoreLock(dataDir, async () => {
++    const store = await loadStore(dataDir);
++    const source = store.bookings.find((item) => item.id === id);
++    if (!source) {
++      throw new BookingError(`booking ${id} not found`, 'not_found');
++    }
++    let date;
++    let start;
++    let end;
++    try {
++      date = parseDateOnly(changes.date ?? source.date);
++      const startMinutes = parseTime(changes.start ?? source.start);
++      const endMinutes = parseTime(changes.end ?? source.end);
++      if (endMinutes <= startMinutes) {
++        throw new BookingError('end must be after start');
++      }
++      start = changes.start ?? source.start;
++      end = changes.end ?? source.end;
++    } catch (err) {
++      if (err instanceof BookingError) throw err;
++      throw new BookingError(err.message);
++    }
++    const booking = {
++      id: store.nextId,
++      date,
++      start,
++      end,
++      room: source.room,
++      name: source.name,
++    };
++    store.bookings.push(booking);
++    store.nextId = booking.id + 1;
++    await saveStore(dataDir, store);
++    return booking;
++  });
++}
++
+ export async function cancelBooking(dataDir, id) {
+   return withStoreLock(dataDir, async () => {
+     const store = await loadStore(dataDir);
+diff --git a/src/cli.js b/src/cli.js
+index 54e3b9a..1da8685 100644
+--- a/src/cli.js
++++ b/src/cli.js
+@@ -1,6 +1,6 @@
+ import { loadRooms } from './rooms.js';
+ import { loadStore } from './store.js';
+-import { addBooking, cancelBooking, priceCents } from './bookings.js';
++import { addBooking, cancelBooking, duplicateBooking, priceCents } from './bookings.js';
+ import { parseDateOnly } from './dates.js';
+ import { formatBookingLine, formatDay, formatMoney } from './format.js';
+ import { buildReport } from './report.js';
+@@ -64,6 +64,7 @@ Commands:
+   day       bookings for one day (--date, --room, --json)
+   add       add a booking (--date, --start, --end, --room, --name, --json)
+   cancel    cancel a booking by id
++  duplicate copy a booking to another time (--date, --start, --end, --json)
+   rooms     list rooms and hourly rates (--json)
+   report    report bookings between two dates (--from, --to, --json)
+   serve     start the HTTP server (--port)
+@@ -168,6 +169,25 @@ async function cmdCancel(positionals, flags) {
+   console.log(`Cancelled #${booking.id} ${booking.date} ${booking.start}-${booking.end} ${booking.room}.`);
+ }
+ 
++async function cmdDuplicate(positionals, flags) {
++  const id = Number(positionals[0]);
++  if (!Number.isInteger(id) || id <= 0) {
++    throw new Error('duplicate needs a booking id');
++  }
++  const booking = await duplicateBooking(dataDirFrom(flags), id, {
++    date: flags.date,
++    start: flags.start,
++    end: flags.end,
++  });
++  if (flags.json) {
++    printJson(booking);
++    return;
++  }
++  console.log(
++    `Duplicated as #${booking.id} ${booking.date} ${booking.start}-${booking.end} ${booking.room}.`,
++  );
++}
++
+ async function cmdRooms(flags) {
+   const rooms = await loadRooms(dataDirFrom(flags));
+   if (flags.json) {
+@@ -222,6 +242,9 @@ async function runCommand(command, positionals, flags) {
+     case 'cancel':
+       await cmdCancel(positionals, flags);
+       break;
++    case 'duplicate':
++      await cmdDuplicate(positionals, flags);
++      break;
+     case 'rooms':
+       await cmdRooms(flags);
+       break;
+diff --git a/test/duplicate.test.js b/test/duplicate.test.js
+new file mode 100644
+index 0000000..e6037d2
+--- /dev/null
++++ b/test/duplicate.test.js
+@@ -0,0 +1,45 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { addBooking, duplicateBooking, listBookings } from '../src/bookings.js';
++import { makeDataDir } from './helpers.js';
++
++test('duplicateBooking copies a booking to a free slot', async (t) => {
++  const dir = makeDataDir(t);
++  const source = await addBooking(dir, {
++    date: '2026-03-04',
++    start: '10:00',
++    end: '11:00',
++    room: 'sun',
++    name: 'Ng',
++  });
++  const copy = await duplicateBooking(dir, source.id, {
++    date: '2026-03-05',
++    start: '14:00',
++    end: '15:00',
++  });
++  assert.notEqual(copy.id, source.id);
++  assert.equal(copy.name, 'Ng');
++  assert.equal(copy.room, 'sun');
++  assert.equal(copy.date, '2026-03-05');
++  const rows = await listBookings(dir);
++  assert.equal(rows.length, 2);
++});
++
++test('duplicateBooking rejects missing ids and bad times', async (t) => {
++  const dir = makeDataDir(t);
++  const source = await addBooking(dir, {
++    date: '2026-03-04',
++    start: '10:00',
++    end: '11:00',
++    room: 'sun',
++    name: 'Ng',
++  });
++  await assert.rejects(
++    duplicateBooking(dir, 99, { date: '2026-03-05' }),
++    (err) => err.code === 'not_found',
++  );
++  await assert.rejects(
++    duplicateBooking(dir, source.id, { date: '2026-03-05', start: '12:00', end: '11:00' }),
++  );
++  await assert.rejects(duplicateBooking(dir, source.id, { date: 'not-a-date' }));
++});
