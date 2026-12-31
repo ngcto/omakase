@@ -19,4 +19,4 @@ The goal, in the owner's words: "even mid-tier models can work better, stronger 
 ## Taste here
 
 - Plain words, short sentences, no jargon.
-- A rule stays only if tests show that it helps. Delete before you add: agents follow only about half of the rules they get (`docs/research.md`).
+- A rule stays only if tests show that it helps. Delete before you add: agents follow only about half of the rules they get.

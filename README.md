@@ -72,10 +72,6 @@ Claude Code puts the plugin's name in front: `/omakase:omakase`.
 
 All of it is short text files. Change or delete any line. Omakase tells you when it adds one.
 
-## Why it looks like this
-
-[What studies found, and what we changed because of it](docs/research.md).
-
 ## License
 
 [MIT](LICENSE). Use it, change it, share it.
