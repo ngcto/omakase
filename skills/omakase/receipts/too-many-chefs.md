@@ -67,4 +67,27 @@ Use it for a hard step that has a check. Not for easy work: it costs several tim
 
 ## One prepared question
 
-For a stronger model or the person: the goal, what must stay true, what you tried with its results, the two or three options you see, and the one question. At most 40 lines.
+For a stronger model or the person. Two moments are worth it:
+
+- **Before a choice that is hard to undo,** when you count as weak and the person named a stronger model: the shape of saved data, a public API, the architecture, login or money. Ask when you have a plan and know the options, before you build. Once for the whole plan, not for each file.
+- **When you are stuck,** and several tries did not help.
+
+No stronger model there? For a choice that is hard to undo, ask the person.
+
+```text
+They asked: <the person's own words, also what they corrected later>
+Must stay true: <limits>
+Tried or found: <what, with the real error or output, not your summary. No secrets>
+Options: <two or three, which one you would take, and why>
+Question: <one>
+Look at the code yourself. Change nothing.
+Answer: go, go with changes, or stop. Then why, what to do, what I missed, and what you checked and what you only guess.
+```
+
+At most 40 lines. The answer is advice, and you still decide:
+
+- **Go with changes:** make them, except where they go against the person's words or something you proved.
+- **Stop:** do not build that plan. Make a new one, or ask the person.
+- It is wrong about the code? Show the proof once. No more than one follow-up.
+
+Tell the person in one line what it said and what you did with it.

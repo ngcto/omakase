@@ -65,7 +65,7 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 | File | What it does |
 | --- | --- |
 | [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
-| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, several tries at once |
+| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, several tries at once, when to ask a stronger model |
 | [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and how |
 | [pics-or-it-didnt-happen.md](skills/omakase/receipts/pics-or-it-didnt-happen.md) | Ways to check any work, live or with a stand-in |
 | [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into skills for yours |
