@@ -34,12 +34,12 @@ What it does with a task:
 
 ## Install
 
-Omakase is one folder of text files, `skills/omakase`, in the open [Agent Skills](https://agentskills.io) format. It needs no program and no certain tool.
+Omakase and its side dish swarmseek are two folders of text files, `skills/omakase` and `skills/swarmseek`, in the open [Agent Skills](https://agentskills.io) format. They need no program and no certain tool.
 
 Paste this into your agent:
 
 ```text
-Set up the omakase skill from https://github.com/ngcto/omakase. Ask me first: for which agents (default: only you), and for this project or all projects?
+Set up the omakase and swarmseek skills from https://github.com/ngcto/omakase. Ask me first: for which agents (default: only you), and for this project or all projects?
 ```
 
 Or do it yourself, for all your projects:
@@ -56,7 +56,7 @@ Or do it yourself, for all your projects:
 | omp | `omp plugin marketplace add ngcto/omakase`<br>`omp plugin install omakase@omakase` |
 | Pi | `pi install git:github.com/ngcto/omakase` |
 | Qwen Code | `qwen extensions install ngcto/omakase:omakase` |
-| OpenCode and others | `npx skills add ngcto/omakase --skill omakase -g` |
+| OpenCode and others | `npx skills add ngcto/omakase -g` |
 
 The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:omakase` in omp and Pi. An agent without skills can use it too: tell it to read `skills/omakase/SKILL.md` first.
 
@@ -89,7 +89,7 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 
 Without a model it takes the newest DeepSeek Flash your agent can reach. Without a goal it looks for what can be better in the whole codebase (speed, reliability, security, structure, readability, tests, agent context) and works until nothing worthwhile is left. That can use a lot of tokens, so name a limit if you have one.
 
-The plugins bring it along. To get only this one: `npx skills add ngcto/omakase --skill swarmseek -g`.
+Every install above brings both. To get only one: `npx skills add ngcto/omakase --skill swarmseek -g`, or `--skill omakase`.
 
 ## What it remembers
 
