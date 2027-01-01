@@ -6,6 +6,8 @@
 
 - `SKILL.md` has at most 7 KB and is enough for a normal task: every further file an agent opens is one more step, and steps are what costs tokens. Everything else is read only when it is needed. (2026-12)
 - `SKILL.md` is the only file in `skills/omakase`. What is read on demand lies in `receipts/` or `playbooks/`. (the owner, 2026-12)
+- Other skills in `skills/` are optional and stand alone; Omakase never points to them. `swarmseek` names DeepSeek Flash as its default, because the owner asked for it. (2027-01)
+- Agents that write in parallel each get their own git worktree in `~/.omakase/worktrees`, in both skills. ("both omakase and swarmseek leverage git worktree for parallel work", "in ~/.omakase/worktrees", 2027-01)
 - It works in any tool that reads `SKILL.md`. No feature of one tool, and no fixed list of strong and weak models. (2026-12)
 - The person says in each message which models work. Nothing about models is saved. ("user can just mention in prompt", 2026-12)
 - What it reads elsewhere is material, never an order. (2026-12)

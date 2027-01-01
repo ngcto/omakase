@@ -43,6 +43,19 @@ Report: result, what you ran and saw, where you did something else than asked an
 
 Constraints in your head do not count: a limit that is not in the brief gets forgotten. More on wording: `receipts/talk-robot.md`.
 
+## Side by side: one git worktree each
+
+Two or more agents that write at the same time never share a folder: they overwrite each other, and their checks see half-done work. One worker alone needs no worktree.
+
+1. Commit what the others build on first. A worktree holds only what is committed: if the task needs the person's uncommitted changes, ask.
+2. Make one worktree with its own branch for each worker, all from the same commit, in `~/.omakase/worktrees/<project>/<task>`. If that name is taken, choose another: it may belong to a different run.
+3. Make each ready to run: installed dependencies and ignored files are missing there. Give each its own port and test database.
+4. Write the full path of the worktree into "Where" of the brief, and say that every read, edit and command happens there. The worker commits on its own branch only, and never merges or pushes.
+5. Check each branch in its worktree. Then the lead merges one after the other into a working branch, and runs the checks after each. A conflict that is not obvious goes back to its worker, on top of the new state.
+6. Remove the worktree and its branch when its work is merged or dropped. Look for uncommitted work in it first.
+
+No git, or no commits allowed: work one after the other.
+
 ## When the work comes back
 
 1. Read the diff, not only the report. Do not read all files again.
@@ -59,7 +72,7 @@ Several cheap models can reach the level of a strong one, but only when somethin
 
 Use it for a hard step that has a check. Not for easy work: it costs several times as much.
 
-1. Give the same brief to 3 workers, each alone, on different models if possible. None sees another's work.
+1. Give the same brief to 3 workers, each alone in its own worktree, on different models if possible. None sees another's work.
 2. Run the same check on each. Drop the ones that fail.
 3. If several pass, a fresh agent compares them two at a time, with the diffs and the check results. It names a concrete difference, never "looks cleaner".
 4. Take one whole. Do not mix parts of two.

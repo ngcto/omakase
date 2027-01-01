@@ -56,7 +56,7 @@ Or do it yourself, for all your projects:
 | omp | `omp plugin marketplace add ngcto/omakase`<br>`omp plugin install omakase@omakase` |
 | Pi | `pi install git:github.com/ngcto/omakase` |
 | Qwen Code | `qwen extensions install ngcto/omakase:omakase` |
-| OpenCode and others | `npx skills add ngcto/omakase -g` |
+| OpenCode and others | `npx skills add ngcto/omakase --skill omakase -g` |
 
 The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:omakase` in omp and Pi. An agent without skills can use it too: tell it to read `skills/omakase/SKILL.md` first.
 
@@ -65,7 +65,7 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 | File | What it does |
 | --- | --- |
 | [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
-| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, several tries at once, when to ask a stronger model |
+| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, git worktrees for parallel work, several tries at once, when to ask a stronger model |
 | [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and how |
 | [pics-or-it-didnt-happen.md](skills/omakase/receipts/pics-or-it-didnt-happen.md) | Ways to check any work, live or with a stand-in |
 | [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into skills for yours |
@@ -76,6 +76,20 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 | [the-menu.md](skills/omakase/receipts/the-menu.md) | READMEs and docs |
 | [talk-robot.md](skills/omakase/receipts/talk-robot.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
 | [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project), doggy-bag (bring notes over from another project) |
+
+## Side dish: swarmseek
+
+[swarmseek](skills/swarmseek/SKILL.md) is a second, optional skill for when your main agent is a strong model. It decides, plans and checks; DeepSeek workers write all the code, side by side, each in its own git worktree under `~/.omakase/worktrees`. Omakase does not need it, and it does not need Omakase.
+
+```text
+/swarmseek add CSV export to the reports page
+/swarmseek use deepseek-v4-pro. move the store package to SQLite
+/swarmseek
+```
+
+Without a model it takes the newest DeepSeek Flash your agent can reach. Without a goal it looks for what can be better in the whole codebase (speed, reliability, security, structure, readability, tests, agent context) and works until nothing worthwhile is left. That can use a lot of tokens, so name a limit if you have one.
+
+The plugins bring it along. To get only this one: `npx skills add ngcto/omakase --skill swarmseek -g`.
 
 ## What it remembers
 
