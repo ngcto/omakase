@@ -25,21 +25,28 @@ That counts for the chat you write it in. Nothing about your models is saved.
 
 What it does with a task:
 
-1. If the goal is not clear yet, it asks first, with a suggestion for each question. Clear and small tasks just start.
-2. It picks the way to work that fits, and decides how to check the result, on the real thing or with a stand-in.
-3. For new kinds of work it looks at how well-known projects do it, and uses established libraries instead of writing its own.
-4. It hands work to cheaper models when there are any, checks what comes back, and remembers what you like.
+1. Your main model, the strong one, looks into it and makes the hard decisions. If a wrong guess would hurt, it asks you first.
+2. It writes a plan: the tasks, their status, and which one blocks which. Small changes skip this; it just makes them.
+3. Weaker, cheaper models write the code. Tasks that do not block each other run at the same time, each in its own git worktree, which Omakase makes and cleans up.
+4. The main model checks each result, merges it, and starts what is free now.
+5. It writes down what was decided and what failed, so the next agent does not start from zero.
+
+**Hillclimb mode** is for a goal that needs several tries, or when you have no strong model. One agent measures the start, tries approaches that really differ, keeps what is better, undoes the rest, and learns from each failure until the goal or your limit is reached. It rarely starts other agents.
+
+```text
+/omakase hillclimb: get the search under 50 ms. at most 2 hours
+```
 
 **Status:** early draft.
 
 ## Install
 
-Omakase and its side dish swarmseek are two folders of text files, `skills/omakase` and `skills/swarmseek`, in the open [Agent Skills](https://agentskills.io) format. They need no program and no certain tool.
+Omakase and its two side dishes are folders of text files in `skills/`, in the open [Agent Skills](https://agentskills.io) format. They need no program and no certain tool.
 
 Paste this into your agent:
 
 ```text
-Set up the omakase and swarmseek skills from https://github.com/ngcto/omakase. Ask me first: for which agents (default: only you), and for this project or all projects?
+Set up the three skills from https://github.com/ngcto/omakase. Ask me first: for which agents (default: only you), and for this project or all projects?
 ```
 
 Or do it yourself, for all your projects:
@@ -64,53 +71,30 @@ The name to type differs a little: `/omakase:omakase` in Claude Code, `/skill:om
 
 | File | What it does |
 | --- | --- |
-| [SKILL.md](skills/omakase/SKILL.md) | All a normal task needs: start, how to work, lead, rules, finish |
-| [too-many-chefs.md](skills/omakase/receipts/too-many-chefs.md) | Who does what, which model, how to hand out work, git worktrees for parallel work, several tries at once, when to ask a stronger model |
-| [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and how |
-| [pics-or-it-didnt-happen.md](skills/omakase/receipts/pics-or-it-didnt-happen.md) | Ways to check any work, live or with a stand-in |
-| [steal-like-a-chef.md](skills/omakase/receipts/steal-like-a-chef.md) | Turn what good projects do into skills for yours |
-| [dont-grow-the-rice.md](skills/omakase/receipts/dont-grow-the-rice.md) | Choose libraries, read and index their docs |
-| [the-usual.md](skills/omakase/receipts/the-usual.md) | What it learns, where, and what never |
-| [send-it-back.md](skills/omakase/receipts/send-it-back.md) | A second pair of eyes when no review bot is there |
-| [talk-human.md](skills/omakase/receipts/talk-human.md) | Buttons, errors, product pages, reports |
-| [the-menu.md](skills/omakase/receipts/the-menu.md) | READMEs and docs |
-| [talk-robot.md](skills/omakase/receipts/talk-robot.md) | Briefs, rules, skills, prompts, tool descriptions and errors |
-| [playbooks/](skills/omakase/playbooks) | For larger work: order-up (ship it), all-you-can-eat (a big job), mise-en-place (set up a project), doggy-bag (bring notes over from another project) |
+| [SKILL.md](skills/omakase/SKILL.md) | The whole workflow: who does what, plan, check, rules |
+| [tickets.md](skills/omakase/receipts/tickets.md) | Hand out tasks, git worktrees, check what comes back |
+| [season-to-taste.md](skills/omakase/receipts/season-to-taste.md) | Hillclimb mode: try, measure, keep or undo, learn |
+| [wait-what.md](skills/omakase/receipts/wait-what.md) | When to ask first, and ways to check any work |
+| [order-up.md](skills/omakase/receipts/order-up.md) | Review, merge, release, deploy |
 
-## Side dish: swarmseek
+## Side dishes
 
-[swarmseek](skills/swarmseek/SKILL.md) is a second, optional skill for when your main agent is a strong model. It decides, plans and checks; DeepSeek workers write all the code, side by side, each in its own git worktree under `~/.omakase/worktrees`. Omakase does not need it, and it does not need Omakase.
+Two small skills that let agents decide more without you. The idea is from [Lauren Tan](https://x.com/poteto/status/2137630422595231887) and her [pstack](https://github.com/cursor/plugins/tree/main/pstack); the text is ours. Stay close at the beginning: nothing becomes a principle without your yes.
 
-```text
-/swarmseek add CSV export to the reports page
-/swarmseek use deepseek-v4-pro. move the store package to SQLite
-/swarmseek
-```
+| Skill | What it does | Say |
+| --- | --- | --- |
+| [design-principles](skills/design-principles/SKILL.md) | The few rules that decide between two good options, drawn from your past choices | `/design-principles` |
+| [empirical-research](skills/empirical-research/SKILL.md) | Checks an idea against your principles, then tries it out small | `/empirical-research should we move to SQLite?` |
 
-Without a model it takes the newest DeepSeek Flash your agent can reach. Without a goal it looks for what can be better in the whole codebase (speed, reliability, security, structure, readability, tests, agent context) and works until nothing worthwhile is left. That can use a lot of tokens, so name a limit if you have one.
-
-Every install above brings both. To get only one: `npx skills add ngcto/omakase --skill swarmseek -g`, or `--skill omakase`.
+Each works alone. A principle is a small skill of its own in your project, `.agents/skills/principle-*`, so Omakase and other agents follow it too.
 
 ## What it remembers
 
-Everything lies in your project. Commit it, so everybody has it.
+One file at the root of your project, `decision.csv`: choices, dead ends and rules you stated, each with the reason. Not a log of everything: at most 50 rows, and what no longer helps is deleted. Commit it, so everybody has it.
 
-- `OMAKASE.md`: what must never break, how to check a change, and what you like. One line in `AGENTS.md` points to it, so every agent finds it.
-- `.omakase/backlog.csv`: what is still to do, and what was tried and did not help.
-- `.omakase/skills/`: ways of working learned from good projects. Say "promote it" to move one to `.agents/skills`, or to your global skills.
-- `.omakase/docs/`: short indexes of library docs.
+`AGENTS.md` is yours. Omakase follows it and never changes it.
 
-All of it is short text files. Only the lead agent changes them. It fixes or deletes lines that are no longer true at the end of each task, and tells you. Change or delete any line yourself, too.
-
-No notes wanted? Say "stop keeping notes here". It writes that down in `AGENTS.md` and asks if the old notes should go. If you keep them, agents still read them, but nobody updates them.
-
-Starting something new? Take your taste with you:
-
-```text
-/omakase bring over what fits from ../maki
-```
-
-It recommends what to bring and what to leave out, warns about what does not fit, and writes nothing until you say yes.
+The plan for a running job lies outside your project, in `~/.omakase/plans`, and is deleted when the job is done.
 
 ## License
 

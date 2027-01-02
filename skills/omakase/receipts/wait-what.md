@@ -1,33 +1,30 @@
-# Wait, what? Make the goal clear
+# Wait, what? The goal and the proof
 
-For when the person has not confirmed the direction, and a wrong guess would give them something they did not expect.
+## Ask
 
-**Ask first** when their words fit two different results, when it is about looks or taste, when it decides what is saved or shown to others, or when it is a big job.
-**Do not ask** when the goal is clear, when a wrong guess is quickly undone, or when they said "just do it" or "you choose". Then take the best option and name it in the report.
+Ask when the words fit two different results, when it is about looks or saved data, or when the job is big. Do not ask when a wrong guess is quickly undone, or the person said "you choose": take the best option and name it in the report.
 
-## How
-
-1. **Facts are your job.** Look in the code, the docs and your notes first. Never ask what you can find out.
-2. **Look for the gaps.** A request often sounds complete and is not. Go through it: who may do it; what happens when something is missing, wrong or fails; what happens to data that is already there; what is shown; where are the limits.
-3. **Decisions are theirs.** That the code does something similar today is a good suggestion, but not an answer: the person may want exactly that to change. Where a wrong guess would hurt, ask anyway. List the open ones, then ask all that can be answered now in one message. A question that hangs on another answer waits for the next round.
-4. Number the questions, most important first. Put your recommendation under each, worded so that "yes" is enough:
+1. Never ask what you can find out yourself.
+2. Look for gaps: who may do it, what happens when something is missing or fails, what happens to old data, where the limits are.
+3. Ask everything in one message, most important first, each with a suggestion, so that "yes" is enough:
 
    ```text
    1. Who may see the export: only admins, or every member?
       I suggest: only admins. It holds email addresses.
    ```
 
-5. If words are not enough, show something: a sketch, a screen without function, two examples of the output.
-6. After each answer, look again at what is open. Stop when no answer would change what you build.
-7. Say it back in at most six lines, and wait for a yes:
+4. Stop when no answer would change what you build.
 
-   ```text
-   You get: ...
-   Not included: ...
-   We will see that it works by: ...
-   I assume: ...
-   ```
+Nobody can answer? Take your suggestions, do nothing that is hard to undo, and put them first in the report.
 
-The confirmed text is the goal. Put it into every brief. If the work shows later that it cannot be done that way, come back and ask; do not bend it quietly.
+## Prove
 
-**Nobody can answer** (a run at night, another program started you): change nothing that is hard to undo, take your own recommendations, and put them first in the report.
+Take the highest line that is possible and safe:
+
+1. The real thing: open the page, run the program, a small real request.
+2. A copy: test account, copied data, local database.
+3. A stand-in made from recorded real answers, also errors and slow ones. Say in the report that it was one.
+4. Old and new version get the same inputs, a program compares.
+5. A screenshot or sample for the person, with one clear question.
+
+No way to check yet? Build a small one first. See it fail once: a check that cannot fail proves nothing. Real accounts, money and messages to people only with permission.
