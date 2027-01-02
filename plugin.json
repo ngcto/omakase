@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "omakase",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Omakase, for any software task: say what you want; it picks how, leads other models, proves the result, and learns your taste.",
   "author": { "name": "Ng" },
   "repository": "https://github.com/ngcto/omakase",
