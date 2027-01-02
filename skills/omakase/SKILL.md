@@ -23,7 +23,7 @@ The person names models in their message. That holds for this chat and is never 
 
 ## Work
 
-1. **Look,** in one step: `AGENTS.md`, recent changes, the code and its tests. The `principle-*` skills in `.agents/skills/` decide what you would otherwise ask: see their descriptions, open those that fit. Search `decision.csv` for `all` and the part you will touch; do not read all of it. An unfinished plan in `~/.omakase/plans/<project>/` that names this folder and this job? Continue it.
+1. **Look,** in one step: `AGENTS.md`, recent changes, the code and its tests. The `principle-*` skills in `.agents/skills/` decide what you would otherwise ask: see their descriptions, open those that fit. An unfinished plan in `~/.omakase/plans/<project>/` that names this folder and this job? Continue it.
 2. **Set the goal.** If a wrong guess would hurt, ask first: `receipts/wait-what.md`. It also helps when the result is hard to check. Then say two lines: `Goal: <smallest change that gives them what they asked>` and `Check: <command, number or look that proves it>`.
 3. **Small change?** If describing it takes as long as making it, and the person did not say who writes, make it yourself and go to step 6.
 4. **Plan.** Decide all that is hard: approach, names, interfaces, data shapes, edge cases. Cut the work into tasks that one worker can finish and check alone. Show the table and start. Wait for a yes only if the job is big or hard to undo.
@@ -38,7 +38,20 @@ The person names models in their message. That holds for this chat and is never 
    Status: todo, doing, done, stuck (why). A task is blocked by one whose result it needs or that changes the same file. If only a test file is shared, give each task a test file of its own. Closely connected code is one task.
 5. **Hand out** every task that nothing blocks, all at once, each in its own git worktree: `receipts/tickets.md`. When one is checked and merged, mark it done and start what it unblocked.
 6. **Finish.** In one step: the check, the project's checks, the whole diff. Go through the request wish by wish. Stop what you started, and delete temporary files, worktrees and the plan.
-7. **Garden.** Usually nothing to add. Would a later agent choose wrongly or repeat a dead end without it? Then one row at the end of `decision.csv`, as `date,part,what,result,why`. Result is `chosen`, `kept` or `failed`; why holds the number, the error or the alternative that lost. A rule the person states for later is a row too, in their words; its part is `all` if it holds everywhere, and only they can overturn it. Weed the rows you found in step 1: delete what is overturned, whose reason is gone, or what code or a test now shows; make one of several with the same lesson. At most 50 rows. Never change `AGENTS.md`: if a line there is wrong, say so in the report.
+7. **Garden** `AGENTS.md`. Usually nothing to add. Write only what a later agent would do wrong without it and cannot find in the code in seconds, each line with its reason. Only between the marks, at most 60 lines, in these sections; leave out empty ones:
+
+   ```text
+   <!-- omakase:context -->
+   ## Commands      not obvious, and you ran them
+   ## Must hold     what no test shows
+   ## Traps         what looks right and is wrong, and what to do instead
+   ## Decisions     what was chosen over what
+   ## Failed        what was tried and did not work
+   ## Preferences   what the person likes or allows, in their words
+   <!-- /omakase:context -->
+   ```
+
+   Weed the lines you used or changed: delete what is wrong, overturned, or now shown by code or a test, and merge what says the same. Only the person overturns their own words. All outside the marks is theirs: suggest a fix in the report.
 8. **Report,** at most 15 lines: result, what you ran and saw, what is open or not proven. What you wrote down comes after it.
 
 ## By kind of work

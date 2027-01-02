@@ -14,7 +14,7 @@ Say "ready" or "not ready", then the problems, worst first, each with file and l
 
 ## Merge, release, deploy
 
-1. Ask, unless the person, `AGENTS.md` or `decision.csv` allows exactly this. A yes to a merge is not a yes to a release.
+1. Ask, unless the person or `AGENTS.md` allows exactly this. A yes to a merge is not a yes to a release.
 2. Take the exact version you will ship: checks green, whole diff read, comments answered. A pull request or something risky needs a review. No other agent there? Say so in the report.
 3. Know the way back before you go. For saved data: a copy.
 4. Ship that version and nothing added later. Something is red? Stop.

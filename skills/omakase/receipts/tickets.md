@@ -10,7 +10,7 @@ The worker knows nothing of this chat and fills gaps badly. So decide everything
 Work only in: <full path of the worktree>, on its branch
 Goal: <what is true afterwards, and why>
 Read first: <AGENTS.md, a fitting principle by full path, one example here to copy>
-Change only: <files>. Never AGENTS.md or decision.csv.
+Change only: <files>. Never AGENTS.md.
 Decided: <approach, names, signatures, data shapes>
 Must stay: <behaviour, public interface, speed>
 Edge cases: <each with its expected result>
@@ -44,4 +44,4 @@ No git, or no commits allowed: one task after the other in the project folder.
 
 While workers run, write the next tasks. Do not do their work a second time.
 
-**At the end** merge the job branch into the person's branch if they, `AGENTS.md` or `decision.csv` allow it, and their uncommitted changes are not in the way. Otherwise keep the branch, name it, and ask.
+**At the end** merge the job branch into the person's branch if they or `AGENTS.md` allow it, and their uncommitted changes are not in the way. Otherwise keep the branch, name it, and ask.

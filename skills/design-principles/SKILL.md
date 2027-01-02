@@ -29,7 +29,7 @@ Remove what nobody uses before you add something new.
 ## Write them
 
 1. Read the `principle-*` skills that are there. Improve one instead of adding a second about the same thing.
-2. Collect real choices: `decision.csv`, what the person corrected, reverted changes, reviews. The same side won more than once? That is a candidate. One case is not.
+2. Collect real choices: `## Decisions` and `## Preferences` in `AGENTS.md`, what the person corrected, reverted changes, reviews. The same side won more than once? That is a candidate. One case is not.
 3. Cases disagree or are missing: ask about a concrete one, "A or B here?", not "what are your values?". At most three at a time.
 4. Show each in its final wording. Write only what the person says yes to.
 

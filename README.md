@@ -90,9 +90,9 @@ Each works alone. A principle is a small skill of its own in your project, `.age
 
 ## What it remembers
 
-One file at the root of your project, `decision.csv`: choices, dead ends and rules you stated, each with the reason. Not a log of everything: at most 50 rows, and what no longer helps is deleted. Commit it, so everybody has it.
+One file, `AGENTS.md`, which most agents load by themselves. Omakase writes only between `<!-- omakase:context -->` and `<!-- /omakase:context -->`, at most 60 lines, in sections: Commands, Must hold, Traps, Decisions, Failed, Preferences. The rest of the file is yours.
 
-`AGENTS.md` is yours. Omakase follows it and never changes it.
+It is not a log of everything: a line stays only as long as it helps. Commit it, so everybody has it.
 
 The plan for a running job lies outside your project, in `~/.omakase/plans`, and is deleted when the job is done.
 

@@ -9,7 +9,7 @@ One agent, one goal, many tries. Taste, change one thing, taste again. Keep what
 3. **Measure the start,** several times. The spread is the noise: a gain smaller than that is no gain.
 4. **Keep some cases aside** that you do not look at while you climb. Use them only at the end: they show if you solved the goal or only the measurement.
 5. **When to stop:** the goal, and the person's limit in time, money or tries. No limit named: five tries in a row without a gain.
-6. Search `decision.csv` for the goal: do not repeat what failed, unless its reason is gone.
+6. Look under `## Failed` in `AGENTS.md`: do not repeat what is there, unless its reason is gone.
 7. Work on a branch of its own, in a git worktree in `~/.omakase/worktrees/<project>/<job>`. Commit the start.
 
 ## Climb
@@ -33,4 +33,4 @@ Rarely. You learn from each try, and another agent does not have that. Start one
 
 ## Finish
 
-Measure start and end again in turns, also with the cases you kept aside. From `tries.csv`, move to `decision.csv` only what saves a later agent a dead end, usually one to three rows. Tries that failed for the same reason become one. Report: start, end, what made the difference, what failed and why, and what you would try next.
+Measure start and end again in turns, also with the cases you kept aside. From `tries.csv`, move to `## Failed` or `## Decisions` in `AGENTS.md` only what saves a later agent a dead end, usually one to three lines. Tries that failed for the same reason become one. Report: start, end, what made the difference, what failed and why, and what you would try next.
